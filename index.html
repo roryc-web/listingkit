@@ -2406,7 +2406,7 @@ footer a,.credit a{color:var(--accent);font-weight:600}
       <div><label for="ref">Listing ref (optional)</label><input id="ref" placeholder="TV-1024"></div>
       <div class="full"><label for="photos">Photos for your posts (optional) <span class="new">NEW</span></label>
         <input id="photos" type="file" accept="image/*" multiple>
-        <div class="hint">Pick up to 4. Each becomes a ready-to-post image with the price, details and QR code. Your photos stay on your phone; nothing is uploaded.</div></div>
+        <div class="hint">Pick up to 10. Each becomes a ready-to-post image with the price, details and QR code. Your photos stay on your phone; nothing is uploaded.</div></div>
     </div>
     <h2 style="margin-top:20px">Your details</h2>
     <div class="grid">
@@ -2594,8 +2594,8 @@ function drawQr(ctx,q,x,y,size,pad){
 /* ---------- Photo cards ---------- */
 let photoFiles=[];
 $("photos").addEventListener("change",e=>{
-  photoFiles=Array.from(e.target.files||[]).filter(f=>/^image\//.test(f.type)).slice(0,4);
-  if((e.target.files||[]).length>4) toast("Using your first 4 photos");
+  photoFiles=Array.from(e.target.files||[]).filter(f=>/^image\//.test(f.type)).slice(0,10);
+  if((e.target.files||[]).length>10) toast("Using your first 10 photos");
   if(!$("results").classList.contains("hidden")&&window._lk) renderCards(window._lk.d,window._lk.url);
 });
 function loadImg(file){ return new Promise((res,rej)=>{ const u=URL.createObjectURL(file); const i=new Image(); i.onload=()=>res(i); i.onerror=rej; i.src=u; }); }
