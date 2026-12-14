@@ -251,6 +251,8 @@ Partners pay a fixed advertising or placement fee, or a flat fee per qualified e
 
 **Bank-repossessed and bank-assisted property.** Banks sell repossessed homes through approved agents and auctioneers; Nedbank, for example, uses only bank-appointed vendors, registered and approved auctioneers and estate agents ([Nedbank](https://personal.nedbank.co.za/terms-and-conditions/repossessed-properties.html)). Bank-assisted sales let owners in arrears sell before repossession, often with help such as settled municipal arrears ([Zawya](https://www.zawya.com/en/economy/africa/south-africa-buying-repossessed-property-in-2026-what-every-savvy-buyer-should-know-aaqk4h7i)), and the banks list this stock on property sites ([Private Property](https://www.privateproperty.co.za/advice/property/articles/bank-repossessions-of-private-properties/9584)). With the founder's banking background, SA Estate Agents can:
 
+Demand runs both ways. Banks want the widest possible exposure for repossessed and assisted-sale stock, because every month a property stays unsold costs them holding costs, rates and levies. Agents want this stock to market and sell, because it brings buyers and commission. SA Estate Agents puts the two together: one bank listing can appear on the portal and be shared by many independent agents across WhatsApp, Facebook, Instagram and the other channels, which is far more exposure than a bank's own website gives it.
+
 - run a "Bank and assisted-sale property" section, with listing packages paid by banks and their panel agents;
 - help independent agents qualify for and join bank panels;
 - route buyers of this stock to the home-loan desk;
