@@ -1,6 +1,45 @@
 # SA Estate Agents: 3-year budget
 
-Planning estimates from the 36-month financial model, 14 December 2026. South African rand (ZAR), excluding VAT. Base case. See the [detailed business plan](BUSINESS_PLAN.md) for the assumptions behind each line, and [budget.csv](budget.csv) for the same table as a spreadsheet file.
+Planning estimates from the 36-month financial model, 14 December 2026. South African rand (ZAR), excluding VAT. Scenarios first, then the target case line by line. See the [detailed business plan](BUSINESS_PLAN.md) for the assumptions behind each line, and [budget.csv](budget.csv) for the same table as a spreadsheet file.
+
+## Scenarios: low to excel
+
+Volumes (agents, home loans, sponsors, advertising, SIM cards) run at 35%, 60%, 100% and 150% of target. Expenses include referral credits. In Low and Medium the plan's gates hold hiring back (one home-loan consultant from month 12, support and ad sales later, marketing and development held flat, founder salary held at R30,000); in Excel the home-loan, support, ad sales and marketing teams grow by half. See [scenarios.csv](scenarios.csv).
+
+| Measure | Low (35%) | Medium (60%) | Target (100%) | Excel (150%) |
+| --- | --- | --- | --- | --- |
+| **Year 1** | | | | |
+| Free agents, year end | 525 | 900 | 1,500 | 2,250 |
+| Paying accounts, year end | 58 | 99 | 165 | 248 |
+| Home loans registered | 10 | 17 | 29 | 44 |
+| Income | R289,840 | R496,869 | R828,115 | R1,242,172 |
+| Expenses (incl. referral credits) | R1,117,717 | R1,166,086 | R1,309,476 | R1,522,214 |
+| Net profit (loss) | (R827,877) | (R669,217) | (R481,361) | (R280,042) |
+| **Year 2** | | | | |
+| Free agents, year end | 1,400 | 2,400 | 4,000 | 6,000 |
+| Paying accounts, year end | 229 | 393 | 655 | 982 |
+| Home loans registered | 52 | 90 | 150 | 225 |
+| Income | R1,627,873 | R2,790,639 | R4,651,065 | R6,976,598 |
+| Expenses (incl. referral credits) | R1,800,861 | R2,017,190 | R3,303,316 | R4,238,975 |
+| Net profit (loss) | (R172,988) | R773,449 | R1,347,749 | R2,737,623 |
+| **Year 3** | | | | |
+| Free agents, year end | 2,450 | 4,200 | 7,000 | 10,500 |
+| Paying accounts, year end | 528 | 906 | 1,510 | 2,265 |
+| Home loans registered | 114 | 196 | 326 | 490 |
+| Income | R4,029,019 | R6,906,890 | R11,511,482 | R17,267,224 |
+| Expenses (incl. referral credits) | R2,659,127 | R3,115,646 | R5,574,077 | R7,513,115 |
+| Net profit (loss) | R1,369,892 | R3,791,244 | R5,937,405 | R9,754,109 |
+| **Three years** | | | | |
+| Total income | R5,946,732 | R10,194,398 | R16,990,662 | R25,485,994 |
+| Total net profit (loss) | R369,027 | R3,895,476 | R6,803,793 | R12,211,690 |
+| Lowest cash point (cumulative loss) | (R1,074,849), month 20 | (R702,654), month 14 | (R566,162), month 13 | (R431,410), month 7 |
+| Profitable every month from | Month 26 | Month 15 | Month 14 | Month 14 |
+| Covered by the R1.5m raise? | Yes | Yes | Yes | Yes |
+| Cash at end of year 3 (R1.5m plus 3-year result) | R1,869,027 | R5,395,476 | R8,303,793 | R13,711,690 |
+
+Without the gates, the Low case would need about R2.5 million: that is why spending on each phase waits for its gate.
+
+## Target case, line by line
 
 | Line | Year 1 | Year 2 | Year 3 | 3-year total |
 | --- | --- | --- | --- | --- |

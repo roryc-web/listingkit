@@ -55,7 +55,7 @@ Rory Conacher headed marketing, sales support and home loans at NBS Bank and wor
 | Paying agent accounts, year end | 165 | 655 | 1,510 |
 | Registered home loans in the year | 29 | 150 | 326 |
 
-Line-by-line income, expenses and sign-ups are in the [3-year budget](BUDGET.md). The business is profitable every month from month 14 and pays back its losses by month 20. With every volume halved and referral credits included, the cash low is R1.42 million in month 26, which the R1.5 million covers.
+Line-by-line income, expenses and sign-ups are in the [3-year budget](BUDGET.md). The business is profitable every month from month 14 and pays back its losses by month 20. Across a range from 35% to 150% of target volumes (with referral credits included and hiring held back by the gates when volumes lag), 3-year income runs from R5.9 million to R25.5 million, and the R1.5 million covers the lowest cash point in every case. See the [scenarios](BUDGET.md).
 
 ## The ask and the roadmap
 

@@ -2,7 +2,7 @@
 
 **ListingKit by SA Estate Agents** · Rory Conacher, founder · 14 December 2026
 
-All financial figures are planning estimates in South African rand (ZAR), excluding VAT, at a planning rate of R16.50 per US dollar. See the [executive overview](EXECUTIVE_OVERVIEW.md) for a two-page summary and the [3-year budget](BUDGET.md) for every line.
+All financial figures are planning estimates in South African rand (ZAR), excluding VAT, at a planning rate of R16.50 per US dollar. See the [executive overview](EXECUTIVE_OVERVIEW.md) for a two-page summary and the [3-year budget](BUDGET.md) for every line and the scenario range.
 
 ## Executive summary
 
@@ -19,7 +19,7 @@ SA Estate Agents is raising **R1.5 million (about $91,000)** to link South Afric
 - **Advertising and sponsorship:** Google ads on free pages, banners for high-value advertisers such as insurers, banks and home-loan providers, and local sponsors on each agent's page, who earn the agent credits.
 - **Services around the sale:** cell packages and contracts for agents, landing pages for the plumbers, electricians, attorneys and other providers agents work with, and later, client document packs sent to originators.
 
-**The numbers (estimates).** Revenue of R0.8 million in year 1, R4.7 million in year 2 and R11.5 million in year 3. The business is profitable every month from month 14 and has paid back its losses by month 20. In a downside case at half the volumes, the cash low is R1.31 million in month 26, which the R1.5 million covers.
+**The numbers (estimates).** Revenue of R0.8 million in year 1, R4.7 million in year 2 and R11.5 million in year 3. The business is profitable every month from month 14 and has paid back its losses by month 20. Across a range from 35% to 150% of target volumes, 3-year income runs from R5.9 million to R25.5 million, and the R1.5 million covers the lowest cash point in every case, with hiring held back by the plan's gates when volumes lag.
 
 | Ask | Use | Runway |
 | --- | --- | --- |
@@ -398,6 +398,20 @@ In the base case the business is profitable every month from month 14 and has pa
 The downside case halves every volume (agents, loans, sponsors, provider pages, SIM cards, advertising) and keeps the costs. Its cash low is R1.31 million in month 26, and it is profitable every month from month 27.
 
 Referral credits come on top as a separate line: about R27,000, R152,000 and R300,000 in years 1 to 3. After them, the base-case cash low is about R566,000 in month 13, and with every volume halved it is R1.42 million in month 26, still inside the R1.5 million. The full line-by-line budget, with agent sign-ups, every income and expense line and the referral credits, is in the [3-year budget sheet](https://claude.ai/artifact/4vYqXXnuu8ww5SvL2KBh3g) and published with the plan on [GitHub](BUDGET.md).
+
+**A range, not a single number.** Volumes run at 35%, 60%, 100% and 150% of target. Expenses include referral credits. In Low and Medium the plan's gates hold hiring back; in Excel the teams grow to carry the extra volume.
+
+|  | Low (35%) | Medium (60%) | Target (100%) | Excel (150%) |
+| --- | --- | --- | --- | --- |
+| Paying accounts, end of year 3 | 528 | 906 | 1,510 | 2,265 |
+| Home loans over 3 years | 176 | 303 | 505 | 759 |
+| Income over 3 years | R5.95m | R10.19m | R16.99m | R25.49m |
+| Net profit over 3 years | R0.37m | R3.90m | R6.80m | R12.21m |
+| Lowest cash point | (R1.07m), month 20 | (R0.70m), month 14 | (R0.57m), month 13 | (R0.43m), month 7 |
+| Profitable every month from | Month 26 | Month 15 | Month 14 | Month 14 |
+| Cash at end of year 3, after the R1.5m | R1.87m | R5.40m | R8.30m | R13.71m |
+
+The R1.5 million covers every case. Without the gates, the Low case would need about R2.5 million, which is why spending on each phase waits for its gate.
 
 **Key assumptions.** Average loan R1.4 million at 0.5% net to us. Google ads earn about R16 a month per free agent (about 400 page views at R40 per 1,000). Business circle slots average R300 a month across packages, half kept and half credited to the agent; provider pages R149 a month. AI and hosting cost R12 per agent a month plus R2,500 fixed. Card and debit-order fees 3.5%. Founder salary R30,000 a month in year 1, R45,000 after. Loan consultants R22,000 a month each plus 15% of loan revenue. Ad and sponsorship sales from month 13, AI calling from month 6, branded sites from month 13. The full model is available on request.
 
