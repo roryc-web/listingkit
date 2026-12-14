@@ -5,24 +5,24 @@ Rory Conacher, founder · 14 December 2026 · [Detailed business plan](BUSINESS_
 
 All financial figures are planning estimates in South African rand (ZAR), excluding VAT.
 
-## In one paragraph
+## In brief
 
-SA Estate Agents links South Africa's independent estate agents to the tools, home loans and services around every property sale, using AI to run at a fraction of the cost of the old portal, franchise and originator models. Agents sign up free, climb from a free landing page to their own website, and earn credits from the providers and agents they bring in. The business earns from agent plans, home-loan commissions, advertising, business-circle sponsorships, cell packages and partner services. It is raising **R1.5 million (about $91,000)** to turn an existing community of about 15,000 agents and property people into a self-sufficient platform within 3 years.
+An independent South African estate agent can enter a property once in ListingKit and get a mobile listing page, ready-made ads for five channels and a WhatsApp button buyers can use to request a viewing. We're raising **R1.5 million (about $91,000)** to put that workflow to work in the SA Estate Agents community of about 15,000 agents and property people, and to link those agents to home loans, advertising and the services around every sale. In 2027 we'll test how often agents return to list another property and what they'll pay for their own website. Our goal is a self-sufficient platform within 3 years.
 
 ## What already exists
 
 | Asset | Status |
 | --- | --- |
-| SA Estate Agents Facebook group | About 15,000 members |
+| SA Estate Agents Facebook group | About 15,000 members (the group and page audiences may overlap) |
 | SA Estate Agents Facebook page | 6,800 followers, 94% recommend |
 | saestateagent.co.za | Owned; the test-and-learn base for the portal and agent sites |
 | ListingKit v1.1 | Live at listingkit.tech: listing landing pages, ready-made ads for five channels, WhatsApp viewing button |
-| ListingKit phase 2 | Built and tested: hosted listings, agent pages, free plan |
+| ListingKit phase 2 | Built and tested, not yet deployed: hosted listings, agent pages, free plan |
 | Spend to date | R0, built with AI tools and the founder's time |
 
 ## The founder
 
-Rory Conacher headed marketing, sales support and home loans at NBS Bank, worked at BOE Bank, and in 2001 launched Bond Choice Home Loans, helping build it to roughly 38% of home-loan intake in South Africa. He sees the same gap today: a home-loan competitor working directly with independent agents and their buyers, now far cheaper to run with AI.
+Rory Conacher headed marketing, sales support and home loans at NBS Bank and worked at BOE Bank. He then launched Bond Choice Home Loans as NBS left home-loan lending, and helped build it into a leading national originator: it placed loans with Absa, FNB HomeLoans, Nedcor, Standard Bank and BoE Private Bank, and became the exclusive originator for all 145 Homenet offices ([ITWeb, Jan 2003](https://www.itweb.co.za/article/going-hi-tech-with-home-loans/Kjlyr7wd9kpMk6am)). He sees the same gap today: a home-loan competitor working directly with independent agents and their buyers, now far cheaper to run with AI.
 
 ## The problem
 
@@ -34,10 +34,10 @@ Rory Conacher headed marketing, sales support and home loans at NBS Bank, worked
 
 ![Agents climb from a free page to their own website](img/product-ladder.png)
 
-1. **Agent tools:** free and ad-supported to start, then R199 to R1,499 a month, ad-free. AI writes listings, cleans photos and drafts posts. Listings go out to SA Estate Agents, the agent's own site, Property24, Private Property, smaller portals, Facebook, WhatsApp and Gumtree.
+1. **Agent tools:** free and ad-supported to start, then R199 to R1,499 a month, ad-free. AI writes listings, cleans photos and drafts posts. Each listing is published on SA Estate Agents and the agent's own site, and prepared as ready-to-post ads for Property24, Private Property, smaller portals, Facebook, WhatsApp and Gumtree, with direct feeds where portals allow them.
 2. **Home loans:** an affordability check and pre-approval on every listing, sent to our loan desk and submitted to several banks. Banks pay the commission, so it is free to buyers.
 3. **Advertising and the business circle:** Google ads on free pages, banners from insurers and banks, and each agent's own circle of providers (originator, bank, conveyancer, plumber, electrician, pest control and more) paying R50 to R1,000+ a month. Half becomes credits for the agent.
-4. **Credits and referrals:** agents earn credits from their circle, from referring other agents and from disclosed product endorsements. Credits pay for higher tiers, AI services, cell phones, fuel and other work costs. Proven by companies such as Jotform and HeyGen, which pay users up to 30% of the revenue they bring in.
+4. **Credits and referrals:** agents earn credits from their circle, from referring other agents and from disclosed product endorsements. Credits pay for higher tiers and AI services first, and later, within caps, for cell phones, fuel and other work costs. In 2027 we test a direct referral reward of 10% of a referred agent's payments for 12 months against a 20% trial, with no multi-level earnings. Companies such as Jotform and HeyGen grew with similar programmes.
 5. **Services around the sale:** cell packages and contracts for agents, provider landing pages, and later, client document packs sent straight to originators and attorneys.
 
 ## Developing agents and serving South Africans
@@ -64,3 +64,9 @@ The business is profitable every month from month 14 and pays back its losses by
 ![Four phases take the business to profit in month 14 and scale by month 36](img/roadmap.png)
 
 Each phase ends at a gate; spending on the next phase waits until the gate is met. 2027 is a test-and-learn year on the existing SA Estate Agents base.
+
+## Questions funders will ask
+
+- **Traction or only a community?** The raise turns an existing community into measured free-to-paid conversion and home-loan volume in 2027. Launch-day usage of the free pages is reported separately from audience numbers.
+- **What if a revenue line lags?** Agent plans and home loans carry the plan; 0.5% net per loan is a conservative assumption, and the downside case with every volume halved stays within the R1.5 million.
+- **What stops the big portals copying the tools?** Tools can be copied; the position can't. We own the community, are independent of any originator, and give every agent their own business circle.

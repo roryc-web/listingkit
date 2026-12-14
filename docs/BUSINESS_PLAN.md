@@ -10,7 +10,7 @@ SA Estate Agents is raising **R1.5 million (about $91,000)** to link South Afric
 
 **A fast start on an audience we already have.** The founder owns the SA Estate Agents brand: a Facebook group of about 15,000 agents and property people, a page with 6,800 followers (94% recommend), the domain saestateagent.co.za, and a working product, ListingKit, live at listingkit.tech. The plan starts as a test-and-learn build on this base, spends 2027 setting working routines with agents, and becomes self-sufficient within 3 years.
 
-**A founder who built a national originator.** Rory Conacher headed marketing, sales support and home loans at NBS Bank, worked at BOE Bank, and in 2001 launched Bond Choice Home Loans, helping build it to roughly 38% of home-loan intake in the country. He sees the same gap today: a home-loan competitor working directly with agents and their buyers, now far cheaper to run with AI.
+**A founder who built a national originator.** Rory Conacher headed marketing, sales support and home loans at NBS Bank, worked at BOE Bank, and launched Bond Choice Home Loans when NBS left home-loan lending, helping build it into a leading national originator that placed loans with all five major lenders and served every office of Homenet, then the country's biggest independent estate agency group. He sees the same gap today: a home-loan competitor working directly with agents and their buyers, now far cheaper to run with AI.
 
 **What we sell.**
 
@@ -31,7 +31,7 @@ Rory Conacher has built a national home-loan business before, and this plan appl
 
 - **NBS Bank:** headed up marketing and sales support, and home loans.
 - **BOE Bank:** continued in banking after NBS.
-- **Bond Choice Home Loans:** launched the brand in 2001 and helped build the business to roughly 38% of all home-loan intake in South Africa.
+- **Bond Choice Home Loans:** launched the brand as NBS left home-loan lending and helped build it into a leading national originator, originating for Absa, FNB HomeLoans, Nedcor, Standard Bank and BoE Private Bank, and the exclusive originator for all 145 Homenet offices from 2003 (\[ITWeb, Jan 2003\](https://www.itweb.co.za/article/going-hi-tech-with-home-loans/Kjlyr7wd9kpMk6am)).
 - **Since then:** has worked in other industries and kept his links with agents, banks and originators.
 - **SA Estate Agents:** built the community to about 15,000 members and shipped ListingKit at no cost, with AI tools doing the work of a small development team.
 - **Other entrepreneurial links:** experience in the blockchain space that may later overlap with property, for example digital contracts with conveyancing attorneys.
@@ -62,7 +62,7 @@ Independent agents pay big-portal prices built for large agencies, juggle severa
 
 Franchise brands such as Harcourts and RE/MAX are strong, but they are costly for the agents inside them. Independents are the largest group of agents in the country, and they need professional tools, a professional platform and a link to the right originators. In the end the property sells itself, provided it gets in front of the buyer.
 
-- **Portals are expensive for one agent.** Property24's 2026 rate card starts at R694 a month (excl. VAT) for a solo agent with 1 to 10 listings, R1,072 in high-interest areas. Agency packages often run R8,000 to R15,000 a month.
+- **Portals are expensive for one agent.** Property24's 2026 rate card starts at R694 a month (excl. VAT) for a solo agent with 1 to 10 listings, with higher tiers and add-ons such as an agency website on top. Agency packages often run R8,000 to R15,000 a month.
 - **Tools are scattered.** An agent re-types the same listing into a portal, Facebook, WhatsApp and Gumtree, and pays separately for a website, a CRM and design help.
 - **The finance referral leaves the agent's hands.** The buyer's home loan is usually passed to a national originator, and the agent keeps a small, disclosed referral fee at best.
 
@@ -117,7 +117,7 @@ Advertising turns free users into revenue, and sponsorship turns each agent's bu
 
 **Three layers of advertising.**
 
-1. **Google ads on free pages.** Targeted ads run on free listing pages and agent pages. Agents on the free plan accept them; paid plans are ad-free. Plan figure (estimate): about R16 a month per free agent.
+1. **Google ads on free pages.** Targeted ads run on free listing pages and agent pages. Agents on the free plan accept them; paid plans are ad-free. Plan figure: about R16 a month per free agent (about 400 page views at R40 per 1,000). Ad rates on property pages vary by season, suburb and device, so this is an illustrative assumption to measure with live analytics in 2027.
 2. **Banner advertising.** Insurers, banks, home-loan providers and developers buy banners on the portal, the group, newsletters and area reports, targeted by suburb and price band.
 3. **Agent sponsorship.** Each agent invites the people they already work with, such as originators, conveyancers, electricians and plumbers, to sponsor their page.
 
@@ -183,7 +183,7 @@ The home-loan arm is the second-largest revenue line from year 2, and the reason
 **Why we can compete with the national originators.**
 
 - **Direct line to agents.** The big originators sign agencies one by one. We already reach about 15,000 agents and property people in one place.
-- **The founder's banking experience.** The founder launched Bond Choice Home Loans and helped build it to roughly 38% of national home-loan intake. Applications are prepared the way banks want them, which raises first-time approvals.
+- **The founder's banking experience.** The founder launched Bond Choice Home Loans and helped build it into a leading national originator working with every major bank. Applications are prepared the way banks want them, which raises first-time approvals.
 - **Built into the agent's tools.** Finance starts on the listing page, not after the offer is signed.
 - **The agent keeps the client.** Status updates and the buyer relationship stay with the agent.
 
@@ -195,7 +195,7 @@ The home-loan arm is the second-largest revenue line from year 2, and the reason
 
 **Client document packs (paid service, years 3 to 5).** When an agent signs a buyer, the buyer's documents (ID, payslips, bank statements, offer to purchase) are scanned on the agent's phone, checked by AI for gaps and sent as one complete pack to the originator, bank or conveyancer the buyer chooses. Agents pay per pack or through their plan, and originators and attorneys receive cleaner files, faster. In time this links agents, originators, banks and attorneys on one platform, which is valuable to the banks as well as to the business.
 
-**Unit economics (planning assumption to confirm with banks and the network).** On an average loan of R1.4 million, we plan on keeping 0.5% net, R7,000 per registered loan, after the network's split and the agent's referral share. Reported gross commissions have been higher, from about 1.2% to 2% over the years, so 0.5% net is a cautious figure.
+**Unit economics (planning assumption to confirm with banks and the network).** On an average loan of R1.4 million, we plan on keeping 0.5% net, R7,000 per registered loan, after the network's split, a buffer for deals that fall through and the agent's referral share. Bank and network commission terms are confidential, so 0.5% is a conservative planning assumption until those terms are signed. Reported gross commissions have been higher, from about 1.2% to 2% over the years, so 0.5% net is a cautious figure.
 
 | Year | Registered loans | Home-loan revenue |
 | --- | --- | --- |
@@ -232,14 +232,15 @@ Every referral is disclosed to the client, and partners are vetted before they a
 
 No one in South Africa offers independent agents their tools, their own website, home loans and a community on a platform that agents themselves can share in. The number-two portal is already owned by the two largest bond originators, which proves that portals and home loans belong together and leaves room for an independent alternative.
 
-| Competitor | What agents get | Price to agents | Our angle |
+| Competitor | What agents get | Price to agents (excl. VAT) | Our angle |
 | --- | --- | --- | --- |
 | Franchise brands (Harcourts, RE/MAX and others) | A strong brand and office support | Franchise fees and commission splits | Independents get professional tools and finance links without franchise costs |
-| Property24 (OLX, Prosus) | Largest buyer audience, about 11 million visits a month | From R694 a month, solo agent | We feed listings to it; we don't replace it |
-| Private Property (largest shareholder BetterHome Group, owner of BetterBond; ooba also a shareholder) | Second-largest audience, about 3 million visits a month; exclusive-listing deals | Claims 20% to 40% of the dominant portal's cost per lead | A channel we publish to, while we stay independent of any originator |
-| MyProperty (Entegral) | Free listings, profile sites | Free to list | Free is hard to beat on price, so we win on AI tools, finance and community |
-| ImmoAfrica, MyRoof, Ekhaya | Smaller portals | Free to about R99 a month | More channels we can publish to |
-| RealtyPA and other CRMs | CRM and portal feeds | R299 to R799 per user a month | We cost less and do the marketing work for the agent |
+| Property24 (OLX, Prosus) | Largest buyer audience, about 11 million visits a month | From R694 a month for a solo agent; higher tiers and add-ons such as an agency website extra | We feed listings to it; we don't replace it |
+| Private Property (largest shareholder BetterHome Group, owner of BetterBond; ooba also a shareholder) | Second-largest audience, about 3 million visits a month; exclusive-listing deals | Not published; claims 20% to 40% of the dominant portal's cost per lead | A channel we publish to, while we stay independent of any originator |
+| MyProperty (Entegral) | Free listings, profile sites | Free to join and list | Free is hard to beat on price, so we win on AI tools, finance and community |
+| ImmoAfrica, MyRoof | Smaller portals, international and value segments | Varies | More channels we can publish to |
+| eKhaya Listing | Township sales and rentals | R70 to R149 per single ad; R299 to R700 a month subscriptions | A partner channel for affordable-market listings |
+| RealtyPA | CRM and portal feeds | R299 per user a month (Individual); R499 per user + R1,500 office fee (Pro); R799 per user + R2,500 office fee (Enterprise) | We cost less and do the marketing work for the agent |
 | ooba, BetterBond | Home loans through agencies, and through their stake in Private Property | Free to buyers; agents get referral fees | We start inside the agent's own tools, with the agent kept in the loop and sharing in the platform |
 
 **What protects us.** A community of about 15,000 that rivals would have to buy with advertising. Agent data and listing history that grow with use. Revenue from several lines, so no single competitor's price change breaks the model. A home-loan desk that grows with every agent who joins.
@@ -270,7 +271,7 @@ The same thinking runs through other models that work:
 - **Two-sided referral rewards** (as Dropbox and Airbnb made famous): the person who refers and the person who joins both get something at once, so there's a reason to act today.
 - **Rewards currencies people spend on daily costs** (as banks' rewards programmes do in South Africa, with points spent on fuel, airtime and data): credits feel like money when they pay real bills.
 - **Endorsement shares:** a professional who recommends a product their clients need earns a disclosed share, the way agents already earn referral fees from originators.
-- **Partner tiers:** the more a partner brings in, the better their rate and benefits.
+- **Partner tiers:** the more a partner brings in, the better their plan tier and benefits, while the referral percentage stays the same for everyone.
 
 SA Estate Agents combines all of these for a closed professional community. The agents who use the tools are the people best placed to sell them to other agents, to their sponsors and to their service providers, and they see a benefit straight away.
 
@@ -299,6 +300,8 @@ SA Estate Agents is also a development programme: it helps independent agents wo
 - **Safety:** how to check that an agent is registered, and how to spot rental and deposit scams.
 - **Local area reports** open to the public, so buyers and sellers see real prices in their suburb.
 
+A first-quarter calendar of 26 step-by-step guides, two a week, is ready (see the appendix).
+
 **What we will measure.** Agents onboarded and trained, agents verified, listings that meet the quality checklist, hours saved per listing, consumers reached by guides, first-time buyers helped to pre-approval, and complaints resolved. These are reported every quarter alongside the financial results.
 
 ## Business model and pricing
@@ -321,11 +324,21 @@ The business earns from seven groups of revenue, and the free plan feeds all of 
 - **Referral credits (stage two):** an agent, agency or service provider who refers another agent earns a share of that agent's monthly spend as credits or vouchers.
 - **Endorsement credits:** an agent who recommends a partner's product, such as insurance, a cell contract or a home-loan pre-approval, earns a disclosed share when the client takes it up.
 
-**An immediate benefit.** Both sides get credits the day a referred agent signs up, so sharing pays off straight away, not only months later.
+**An immediate benefit.** A new agent gets welcome credits the day they sign up through a referral link. The referrer's credits are released after 30 days, on payments that have actually cleared, so rewards are never paid on sign-ups that don't stick.
 
-**Credits that pay real bills.** Credits buy a better tier, more listings and AI services, and through voucher partners they can also pay for an agent's cell phone and package, fuel and other work costs. Voucher redemptions cost the business cash, so they open once an agent's credit balance passes a set level and are funded from the revenue that earned them.
+**The 2027 referral test.** In 2027 we test a single direct referral reward. Free and paid agents earn platform credit equal to **10%** of a new customer's net subscription payments for the first 12 months. A limited trial compares **20%** over the same period. Invited agents are split at random into no-reward, 10% and 20% groups, and after 90 days we keep the lowest rate that produces the best extra contribution per invited agent, then recheck monthly cash and break-even before extending it. At R449 a month for 12 months, 10% costs R538.80 per referred Pro agent and 20% costs R1,077.60.
 
-The referral and credit system is refined and tested in 2027 before full rollout. A starting design to test: 20% of a referred agent's spend for 12 months, paid as credits, with higher rates for partners who bring in more, on direct referrals only, so it stays a simple referral scheme. Referral and endorsement credits are not in the financial model; they are paid out of the extra revenue that referred agents and endorsed sales bring. Tax treatment of credits and vouchers for agents is checked with an accountant before launch.
+**Pilot rules.**
+
+- One referrer per new billing account; no self-referrals or related accounts.
+- Credits are calculated on cleared payments excluding VAT, discounts, credit-funded amounts, refunds and chargebacks, and are reversed if a payment is later refunded.
+- Home-loan commissions, endorsements, provider fees and add-ons don't count towards referral credit, and the 50% sponsor share stays separate.
+- Nobody earns for referrals made by someone else, and there are no recruitment ranks, team earnings or joining fees.
+- The reward is shown next to every invite link.
+
+**Credits that pay real bills, in stages.** In the 2027 test, credits pay only for plan upgrades and AI services. Once the accounting and legal review is done, we test vouchers for cell phones and packages, fuel and other work costs, with a R500 minimum cleared balance and a R250 monthly cap per agent, paid only from funds already set aside. Credits issued, redeemed and outstanding are tracked separately, and a redeemed credit is never counted as new cash.
+
+Referral and endorsement credits are not in the financial model; they must pay for themselves through the extra revenue that referred agents bring, which the 2027 test measures. Tax treatment of credits and vouchers for agents is checked with an accountant before launch.
 
 **Revenue by group, year 3 (estimates).**
 
@@ -411,6 +424,34 @@ Each phase ends at a gate. If a gate is missed, spending on the next phase waits
 
 **Team plan.** Founder full-time from funding. A part-time operations and compliance administrator from month 3. A home-loan consultant from month 9, a second from month 18 and a third from month 25. Customer support from month 19, and an advertising and sponsorship seller from month 13. Development is contracted and AI-assisted.
 
+## Questions funders will ask
+
+**"Is there traction, or only a community?"** The R1.5 million turns an existing community of about 15,000 agents and property people into measured free-to-paid conversion and home-loan volume in 2027; we are not building the audience from zero. Launch-day usage of the free listing pages is reported with the application, separately from audience numbers, even if it is small.
+
+**"The model has many revenue lines. What if some lag?"** Agent plans and home loans carry the plan; advertising, the business circle and cell packages add to it. The 0.5% net loan figure is a conservative assumption, we start inside an accredited origination network, and the downside case with every volume halved still stays within the R1.5 million.
+
+**"What stops Property24 or Private Property copying the AI tools?"** Tools can be copied; the position can't. SA Estate Agents already owns the community, is independent of any originator, and gives every agent the same tools plus their own business circle. Private Property's ownership ties it to the originators that compete for the agent's buyers.
+
+## Appendix: first-quarter consumer guides
+
+Each title is a short, illustrated step-by-step guide, published on Tuesdays and Thursdays.
+
+| Week | Tuesday | Thursday |
+| --- | --- | --- |
+| Jan, week 1 | How to check an estate agent's credentials | How to spot a copied property listing |
+| Jan, week 2 | How to compare asking prices in one suburb | How to build a shortlist on your phone |
+| Jan, week 3 | How to estimate a monthly bond repayment | How to budget for costs beyond the bond |
+| Jan, week 4 | How to request a viewing on WhatsApp | How to prepare a viewing checklist |
+| Feb, week 1 | How to compare two homes after a viewing | How to ask for a property disclosure form |
+| Feb, week 2 | How to read a municipal account | How to check what a sectional title levy covers |
+| Feb, week 3 | How to organise documents for pre-approval | How to share proof of income securely |
+| Feb, week 4 | How to compare home loan quotes | How to test your budget against a rate increase |
+| Mar, week 1 | How to find key dates in an offer to purchase | How to list questions for your conveyancer |
+| Mar, week 2 | How to verify bank details before paying a deposit | How to recognise a fake transfer email |
+| Mar, week 3 | How to track a property transfer | How to prepare for key handover |
+| Mar, week 4 | How to check a rental advert before paying | How to compare rental deposits and fees |
+| Mar, week 5 | How to photograph defects at move-in | How to record opening meter readings |
+
 ## Sources
 
 As of 14 Dec 2026. Portal prices are from the founder's December 2026 competitor refresh.
@@ -431,3 +472,5 @@ As of 14 Dec 2026. Portal prices are from the founder's December 2026 competitor
 - [Jotform affiliate programme](https://eu.jotform.com/partnership/affiliate)
 - [Jotform agency partner programme](https://jotform.com/partnership/agency/)
 - [HeyGen affiliate programme](https://www.heygen.com/affiliate-program)
+- [ITWeb: Bond Choice and Homenet joint venture, Jan 2003](https://www.itweb.co.za/article/going-hi-tech-with-home-loans/Kjlyr7wd9kpMk6am)
+- Competitor prices for RealtyPA and eKhaya Listing: their published price lists, checked by the AI review team on 14 Dec 2026
