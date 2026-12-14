@@ -38,3 +38,7 @@ Net profit (loss),-454098,1499598,6237209,7282709
 Cumulative profit (loss),-454098,1045500,7282709,
 Funding raised,1500000,0,0,1500000
 Cash at year end (funding plus cumulative result),1045902,2545500,8782709,
+"With the referral programme (direct 10% to 30%, plus 5% second level)",,,,
+"Referral credits given (platform credit, not cash)",27263,151849,299804,478916
+Net profit after referral credits,-481361,1347749,5937405,6803793
+Cash at year end after referral credits,1018639,2366388,8303793,

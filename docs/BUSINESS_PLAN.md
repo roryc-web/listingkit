@@ -2,7 +2,7 @@
 
 **ListingKit by SA Estate Agents** · Rory Conacher, founder · 14 December 2026
 
-All financial figures are planning estimates in South African rand (ZAR), excluding VAT, at a planning rate of R16.50 per US dollar. See the [executive overview](EXECUTIVE_OVERVIEW.md) for a two-page summary.
+All financial figures are planning estimates in South African rand (ZAR), excluding VAT, at a planning rate of R16.50 per US dollar. See the [executive overview](EXECUTIVE_OVERVIEW.md) for a two-page summary and the [3-year budget](BUDGET.md) for every line.
 
 ## Executive summary
 
@@ -271,7 +271,7 @@ The same thinking runs through other models that work:
 - **Two-sided referral rewards** (as Dropbox and Airbnb made famous): the person who refers and the person who joins both get something at once, so there's a reason to act today.
 - **Rewards currencies people spend on daily costs** (as banks' rewards programmes do in South Africa, with points spent on fuel, airtime and data): credits feel like money when they pay real bills.
 - **Endorsement shares:** a professional who recommends a product their clients need earns a disclosed share, the way agents already earn referral fees from originators.
-- **Partner tiers:** the more a partner brings in, the better their plan tier and benefits, while the referral percentage stays the same for everyone.
+- **Partner tiers:** the more paying agents a partner refers directly, the higher their referral rate (10%, 20% or 30%) and plan benefits.
 
 SA Estate Agents combines all of these for a closed professional community. The agents who use the tools are the people best placed to sell them to other agents, to their sponsors and to their service providers, and they see a benefit straight away.
 
@@ -311,12 +311,14 @@ The business earns from seven groups of revenue, and the free plan feeds all of 
 | Plan or product | Price (excl. VAT) | What the buyer gets |
 | --- | --- | --- |
 | Free | R0, ad-supported | Listing landing pages (2 active), ready-made ads for five channels, photo posts, WhatsApp viewing button; pages carry Google ads |
-| Starter | R199 a month, no ads | Unlimited listing pages, agent page on saestateagent.co.za, links to WhatsApp, Facebook and portal feeds, free valuation tool that captures seller leads |
-| Pro | R449 a month + R1,500 once-off set-up, no ads | The agent's own website on their own domain, content studio, suburb area reports, post scheduling, home-loan progress dashboard |
-| Agency | R1,499 a month, no ads | Up to 10 agents, office website, lead routing between agents |
+| Starter | R199 a month, no ads | Unlimited listing pages, agent page on saestateagent.co.za, posting to WhatsApp and Facebook, portal-ready ads, free valuation tool that captures seller leads |
+| Pro | R449 a month + R1,500 once-off set-up, no ads | The agent's own website on their own domain, posting to Facebook, WhatsApp, Instagram and X, content studio, suburb area reports, post scheduling, a monthly area newsletter drafted by AI, home-loan progress dashboard |
+| Agency | R1,499 a month, no ads | Up to 10 agents, office website, lead routing between agents, every social channel including LinkedIn and TikTok, and a tailored weekly regional newsletter with AI-drafted questions and answers, area updates and listings |
 | AI credits | R10 each | Voice-note-to-listing, photo clean-up and extra AI work beyond the plan |
 | Business circle package | R50 to R1,000+ a month (planning average R300) | Circle, Featured or Premium: a provider's place in an agent's circle; half is credited to the agent |
 | Provider landing page | R149 a month | A service provider's own page with services, areas and WhatsApp enquiries |
+
+**More channels, more reason to move up.** Free and Starter agents publish to WhatsApp and Facebook. Pro adds Instagram and X, and Agency adds LinkedIn, TikTok and other channels. Each week AI drafts questions and answers for the agent's area, local market updates and a newsletter tailored to the agent's region, which the agent checks and sends. Wider reach and done-for-you content are what agents pay the higher tiers for.
 
 **Free sign-up, usage tiers and referral credits.** Everyone signs up free. Agents then move up tiers by usage, and each tier brings scale benefits: more active listings, more AI credits and more services. Three kinds of credit pay for a tier jump without the agent spending more cash:
 
@@ -326,19 +328,37 @@ The business earns from seven groups of revenue, and the free plan feeds all of 
 
 **An immediate benefit.** A new agent gets welcome credits the day they sign up through a referral link. The referrer's credits are released after 30 days, on payments that have actually cleared, so rewards are never paid on sign-ups that don't stick.
 
-**The 2027 referral test.** In 2027 we test a single direct referral reward. Free and paid agents earn platform credit equal to **10%** of a new customer's net subscription payments for the first 12 months. A limited trial compares **20%** over the same period. Invited agents are split at random into no-reward, 10% and 20% groups, and after 90 days we keep the lowest rate that produces the best extra contribution per invited agent, then recheck monthly cash and break-even before extending it. At R449 a month for 12 months, 10% costs R538.80 per referred Pro agent and 20% costs R1,077.60.
+**Agents are the sales force.** Estate agents are natural salespeople, and they already talk to other agents and to the providers they work with. Every referral they make is a sale we don't pay a sales team for. Alongside them, an AI marketing team of AI agents with written rules reaches out to agents on the free trial: welcome messages, tips, reminders before a trial ends and offers to move up a tier. SA Estate Agents still sells directly too, so revenue comes in two ways: direct sign-ups through our own AI marketing, and sign-ups that agents and providers refer.
+
+**Tiered referral credits.** The referral reward is a referral business, not network marketing, and is built to meet South African law and social media advertising rules.
+
+| Level | Who earns | Credit, for 12 months | Rule |
+| --- | --- | --- | --- |
+| Direct, tier 1 | Anyone who refers 1 to 4 paying agents | 10% of each referred agent's subscription payments | Always on |
+| Direct, tier 2 | 5 to 14 paying agents referred | 20% | Always on |
+| Direct, tier 3 | 15 or more paying agents referred | 30% | Always on |
+| Second level | The referrer of the agent who made the referral | 5%, platform credit only | Only if legal advice confirms it, and never advertised as an income opportunity |
+
+The safeguards that keep it a referral business:
+
+- Credits are earned only on real subscription payments that have cleared, never on sign-ups, joining fees or purchases, and are reversed if a payment is refunded.
+- Nobody pays to join or to qualify, and there are no ranks, team targets or earnings that depend on recruiting.
+- No more than two levels, and the second is small, capped and paid in platform credit.
+- The reward is shown next to every invite link, and ads sell the product, never "earn money by recruiting".
+
+South Africa's Consumer Protection Act prohibits promoting or joining a pyramid scheme ([section 43](https://www.acts.co.za/consumer-protection-/43_pyramid_and_related_schemes)), and Meta's ad rules bar ads that promote quick-money models, including multi-level marketing opportunities ([Meta](https://transparency.meta.com/de-de/policies/ad-standards/deceptive-content/unrealistic-outcomes)). Because every credit comes from a real subscription that an agent uses, and the second level waits for a legal opinion, the programme stays on the right side of both.
+
+**The 2027 test.** Invited agents are split at random into groups with no reward, a flat 10% and the tiered 10% to 30% scale. After 90 days we keep the design that brings in the most extra contribution per invited agent, and we recheck monthly cash and break-even before rolling it out.
 
 **Pilot rules.**
 
 - One referrer per new billing account; no self-referrals or related accounts.
-- Credits are calculated on cleared payments excluding VAT, discounts, credit-funded amounts, refunds and chargebacks, and are reversed if a payment is later refunded.
+- Credits are calculated on cleared payments excluding VAT, discounts, credit-funded amounts, refunds and chargebacks.
 - Home-loan commissions, endorsements, provider fees and add-ons don't count towards referral credit, and the 50% sponsor share stays separate.
-- Nobody earns for referrals made by someone else, and there are no recruitment ranks, team earnings or joining fees.
-- The reward is shown next to every invite link.
 
 **Credits that pay real bills, in stages.** In the 2027 test, credits pay only for plan upgrades and AI services. Once the accounting and legal review is done, we test vouchers for cell phones and packages, fuel and other work costs, with a R500 minimum cleared balance and a R250 monthly cap per agent, paid only from funds already set aside. Credits issued, redeemed and outstanding are tracked separately, and a redeemed credit is never counted as new cash.
 
-Referral and endorsement credits are not in the financial model; they must pay for themselves through the extra revenue that referred agents bring, which the 2027 test measures. Tax treatment of credits and vouchers for agents is checked with an accountant before launch.
+Referral credits are shown on their own lines in the 3-year budget: about R27,000, R152,000 and R300,000 in years 1 to 3, assuming half of new paying agents come through a referral at an average 20% plus the second level. That replaces most of the cost of a sales team, and the 2027 test checks that the credits pay for themselves. Tax treatment of credits and vouchers for agents is checked with an accountant before launch.
 
 **Revenue by group, year 3 (estimates).**
 
@@ -377,7 +397,7 @@ In the base case the business is profitable every month from month 14 and has pa
 
 The downside case halves every volume (agents, loans, sponsors, provider pages, SIM cards, advertising) and keeps the costs. Its cash low is R1.31 million in month 26, and it is profitable every month from month 27.
 
-The full line-by-line budget (agent sign-ups, every income and expense line, cash after funding) is in the [3-year budget](BUDGET.md).
+Referral credits come on top as a separate line: about R27,000, R152,000 and R300,000 in years 1 to 3. After them, the base-case cash low is about R566,000 in month 13, and with every volume halved it is R1.42 million in month 26, still inside the R1.5 million. The full line-by-line budget, with agent sign-ups, every income and expense line and the referral credits, is in the [3-year budget sheet](https://claude.ai/artifact/4vYqXXnuu8ww5SvL2KBh3g) and published with the plan on [GitHub](BUDGET.md).
 
 **Key assumptions.** Average loan R1.4 million at 0.5% net to us. Google ads earn about R16 a month per free agent (about 400 page views at R40 per 1,000). Business circle slots average R300 a month across packages, half kept and half credited to the agent; provider pages R149 a month. AI and hosting cost R12 per agent a month plus R2,500 fixed. Card and debit-order fees 3.5%. Founder salary R30,000 a month in year 1, R45,000 after. Loan consultants R22,000 a month each plus 15% of loan revenue. Ad and sponsorship sales from month 13, AI calling from month 6, branded sites from month 13. The full model is available on request.
 
@@ -476,3 +496,5 @@ As of 14 Dec 2026. Portal prices are from the founder's December 2026 competitor
 - [HeyGen affiliate programme](https://www.heygen.com/affiliate-program)
 - [ITWeb: Bond Choice and Homenet joint venture, Jan 2003](https://www.itweb.co.za/article/going-hi-tech-with-home-loans/Kjlyr7wd9kpMk6am)
 - Competitor prices for RealtyPA and eKhaya Listing: their published price lists, checked by the AI review team on 14 Dec 2026
+- [Consumer Protection Act, section 43: pyramid and related schemes](https://www.acts.co.za/consumer-protection-/43_pyramid_and_related_schemes)
+- [Meta Advertising Standards: unrealistic outcomes and income opportunities](https://transparency.meta.com/de-de/policies/ad-standards/deceptive-content/unrealistic-outcomes)

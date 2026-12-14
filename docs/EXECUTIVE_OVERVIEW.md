@@ -34,10 +34,10 @@ Rory Conacher headed marketing, sales support and home loans at NBS Bank and wor
 
 ![Agents climb from a free page to their own website](img/product-ladder.png)
 
-1. **Agent tools:** free and ad-supported to start, then R199 to R1,499 a month, ad-free. AI writes listings, cleans photos and drafts posts. Each listing is published on SA Estate Agents and the agent's own site, and prepared as ready-to-post ads for Property24, Private Property, smaller portals, Facebook, WhatsApp and Gumtree, with direct feeds where portals allow them.
+1. **Agent tools:** free and ad-supported to start, then R199 to R1,499 a month, ad-free. Higher tiers add more social channels (Instagram, X, LinkedIn, TikTok) and an AI-drafted regional newsletter with weekly area questions and answers. AI writes listings, cleans photos and drafts posts. Each listing is published on SA Estate Agents and the agent's own site, and prepared as ready-to-post ads for Property24, Private Property, smaller portals, Facebook, WhatsApp and Gumtree, with direct feeds where portals allow them.
 2. **Home loans:** an affordability check and pre-approval on every listing, sent to our loan desk and submitted to several banks. Banks pay the commission, so it is free to buyers.
 3. **Advertising and the business circle:** Google ads on free pages, banners from insurers and banks, and each agent's own circle of providers (originator, bank, conveyancer, plumber, electrician, pest control and more) paying R50 to R1,000+ a month. Half becomes credits for the agent.
-4. **Credits and referrals:** agents earn credits from their circle, from referring other agents and from disclosed product endorsements. Credits pay for higher tiers and AI services first, and later, within caps, for cell phones, fuel and other work costs. In 2027 we test a direct referral reward of 10% of a referred agent's payments for 12 months against a 20% trial, with no multi-level earnings. Companies such as Jotform and HeyGen grew with similar programmes.
+4. **Agents as the sales force:** agents are natural salespeople, so referrals replace a costly sales team, while an AI marketing team of rule-based AI agents follows up every free-trial agent. Agents earn tiered credits of 10%, 20% or 30% of each referred agent's subscription for 12 months, by how many paying agents they have referred, plus a small 5% second level only if legal advice confirms it. Credits come only from real subscription payments; there are no joining fees, ranks or recruitment earnings, so it stays a referral business, not network marketing. Credits pay for higher tiers and AI services first, and later, within caps, for cell phones, fuel and other work costs. Referral credits cost about R27,000, R152,000 and R300,000 in years 1 to 3 and are shown in the budget.
 5. **Services around the sale:** cell packages and contracts for agents, provider landing pages, and later, client document packs sent straight to originators and attorneys.
 
 ## Developing agents and serving South Africans
@@ -55,7 +55,7 @@ Rory Conacher headed marketing, sales support and home loans at NBS Bank and wor
 | Paying agent accounts, year end | 165 | 655 | 1,510 |
 | Registered home loans in the year | 29 | 150 | 326 |
 
-Line-by-line income, expenses and sign-ups are in the [3-year budget](BUDGET.md). The business is profitable every month from month 14 and pays back its losses by month 20. With every volume halved, the cash low is R1.31 million in month 26, which the R1.5 million covers.
+Line-by-line income, expenses and sign-ups are in the [3-year budget](BUDGET.md). The business is profitable every month from month 14 and pays back its losses by month 20. With every volume halved and referral credits included, the cash low is R1.42 million in month 26, which the R1.5 million covers.
 
 ## The ask and the roadmap
 
