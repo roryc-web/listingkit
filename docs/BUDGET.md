@@ -37,6 +37,20 @@ Volumes (agents, home loans, sponsors, advertising, SIM cards) run at 35%, 60%, 
 | Covered by the R1.5m raise? | Yes | Yes | Yes | Yes |
 | Cash at end of year 3 (R1.5m plus 3-year result) | R1,869,027 | R5,395,476 | R8,303,793 | R13,711,690 |
 
+**Income by type over 3 years.** Every income line scales with volume; home loans are about 21% of income in every case.
+
+| Income type | Low (35%) | Medium (60%) | Target (100%) | Excel (150%) |
+| --- | --- | --- | --- | --- |
+| Agent plans (paid subscriptions) | R2,169,739 | R3,719,552 | R6,199,253 | R9,298,880 |
+| Website set-up fees | R236,250 | R405,000 | R675,000 | R1,012,500 |
+| AI credits | R421,673 | R722,868 | R1,204,780 | R1,807,170 |
+| Home loans | R1,238,475 | R2,123,100 | R3,538,500 | R5,307,750 |
+| Business circle (partner ads on paid pages) and provider pages | R708,343 | R1,214,303 | R2,023,838 | R3,035,757 |
+| Google ads on free pages | R620,582 | R1,063,855 | R1,773,091 | R2,659,636 |
+| Banner advertising (portal, group, newsletters, area reports) | R247,800 | R424,800 | R708,000 | R1,062,000 |
+| Cell packages | R303,870 | R520,920 | R868,200 | R1,302,300 |
+| **Total income** | **R5,946,732** | **R10,194,397** | **R16,990,662** | **R25,485,993** |
+
 Without the gates, the Low case would need about R2.5 million: that is why spending on each phase waits for its gate.
 
 ## Target case, line by line

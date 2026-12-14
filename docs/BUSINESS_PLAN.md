@@ -14,7 +14,7 @@ SA Estate Agents is raising **R1.5 million (about $91,000)** to link South Afric
 
 **What we sell.**
 
-- **Agent tools:** a ladder from a free, ad-supported landing page, to a page linked to WhatsApp, Facebook and the big portals, to the agent's own ad-free website, from R0 to R449 a month (Property24's solo-agent entry package is R694 a month). Everyone signs up free, and credits from sponsors and from referring other agents pay for higher tiers.
+- **Agent tools:** a ladder from a free, ad-supported landing page, to a page linked to WhatsApp, Facebook and the big portals, to the agent's own website, which shows only the agent's own partners, from R0 to R449 a month (Property24's solo-agent entry package is R694 a month). Everyone signs up free, and credits from sponsors and from referring other agents pay for higher tiers.
 - **Home loans:** buyers' finance applications sent straight from the agent's listing to our loan desk.
 - **Advertising and sponsorship:** Google ads on free pages, banners for high-value advertisers such as insurers, banks and home-loan providers, and local sponsors on each agent's page, who earn the agent credits.
 - **Services around the sale:** cell packages and contracts for agents, landing pages for the plumbers, electricians, attorneys and other providers agents work with, and later, client document packs sent to originators.
@@ -82,7 +82,7 @@ Agents start free and climb to their own website, and each step costs less than 
 
 ![Agents climb from a free page to their own website](img/product-ladder.png)
 
-1. **Landing page (free).** One listing becomes a mobile page with a WhatsApp viewing button, plus ready-made ads and photo posts for five channels. This is ListingKit v1.1, live today. Free pages carry targeted Google ads, which pay for the free plan; agents who don't pay accept the ads, and every paid plan is ad-free.
+1. **Landing page (free).** One listing becomes a mobile page with a WhatsApp viewing button, plus ready-made ads and photo posts for five channels. This is ListingKit v1.1, live today. Free pages carry targeted Google ads, which pay for the free plan; agents who don't pay accept the ads. Paid plans carry no Google ads: they show only the agent's own partner advertising (their business circle), built into their landing pages and website.
 2. **Integration (Starter).** The agent gets a page on saestateagent.co.za, linked to their WhatsApp Business, Facebook page and portal feeds, and a free valuation tool that brings in seller leads.
 3. **Own website (Pro).** We move the agent to their own site on their own domain, set up in a day. The agent owns the domain and can take it with them, which builds trust. Area reports and a content studio make them the known expert in their suburbs.
 4. **Office (Agency).** Small independent offices run all their agents on one site, with leads routed to the right agent.
@@ -117,9 +117,11 @@ Advertising turns free users into revenue, and sponsorship turns each agent's bu
 
 **Three layers of advertising.**
 
-1. **Google ads on free pages.** Targeted ads run on free listing pages and agent pages. Agents on the free plan accept them; paid plans are ad-free. Plan figure: about R16 a month per free agent (about 400 page views at R40 per 1,000). Ad rates on property pages vary by season, suburb and device, so this is an illustrative assumption to measure with live analytics in 2027.
+1. **Google ads on free pages.** Targeted ads run on free listing pages and agent pages. Agents on the free plan accept them; paid plans carry no Google ads and show only the agent's own partners. Plan figure: about R16 a month per free agent (about 400 page views at R40 per 1,000). Ad rates on property pages vary by season, suburb and device, so this is an illustrative assumption to measure with live analytics in 2027.
 2. **Banner advertising.** Insurers, banks, home-loan providers and developers buy banners on the portal, the group, newsletters and area reports, targeted by suburb and price band.
 3. **Agent sponsorship.** Each agent invites the people they already work with, such as originators, conveyancers, electricians and plumbers, to sponsor their page.
+
+**Sharing multiplies every advertising line.** Each time an agent shares a listing to WhatsApp, Facebook, Instagram, X or another platform, more buyers and sellers open the page. On a free page those views earn Google ad income; on a paid page they show the agent's own partners, which is what makes a business-circle slot worth paying for. The more agents share, and the more platforms they share to, the more page views every advertising line earns. The plan's R16 a month per free agent assumes about 400 views; agents who share widely will beat that, and the 2027 test measures it.
 
 ![Local sponsors pay for agent pages and earn the agent credits](img/business-circle.png)
 
@@ -311,9 +313,9 @@ The business earns from seven groups of revenue, and the free plan feeds all of 
 | Plan or product | Price (excl. VAT) | What the buyer gets |
 | --- | --- | --- |
 | Free | R0, ad-supported | Listing landing pages (2 active), ready-made ads for five channels, photo posts, WhatsApp viewing button; pages carry Google ads |
-| Starter | R199 a month, no ads | Unlimited listing pages, agent page on saestateagent.co.za, posting to WhatsApp and Facebook, portal-ready ads, free valuation tool that captures seller leads |
-| Pro | R449 a month + R1,500 once-off set-up, no ads | The agent's own website on their own domain, posting to Facebook, WhatsApp, Instagram and X, content studio, suburb area reports, post scheduling, a monthly area newsletter drafted by AI, home-loan progress dashboard |
-| Agency | R1,499 a month, no ads | Up to 10 agents, office website, lead routing between agents, every social channel including LinkedIn and TikTok, and a tailored weekly regional newsletter with AI-drafted questions and answers, area updates and listings |
+| Starter | R199 a month, no Google ads, own partners only | Unlimited listing pages, agent page on saestateagent.co.za, posting to WhatsApp and Facebook, portal-ready ads, free valuation tool that captures seller leads |
+| Pro | R449 a month + R1,500 once-off set-up, no Google ads, own partners only | The agent's own website on their own domain, posting to Facebook, WhatsApp, Instagram and X, content studio, suburb area reports, post scheduling, a monthly area newsletter drafted by AI, home-loan progress dashboard |
+| Agency | R1,499 a month, no Google ads, own partners only | Up to 10 agents, office website, lead routing between agents, every social channel including LinkedIn and TikTok, and a tailored weekly regional newsletter with AI-drafted questions and answers, area updates and listings |
 | AI credits | R10 each | Voice-note-to-listing, photo clean-up and extra AI work beyond the plan |
 | Business circle package | R50 to R1,000+ a month (planning average R300) | Circle, Featured or Premium: a provider's place in an agent's circle; half is credited to the agent |
 | Provider landing page | R149 a month | A service provider's own page with services, areas and WhatsApp enquiries |
