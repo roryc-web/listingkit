@@ -17,7 +17,7 @@ SA Estate Agents is raising **R1.5 million (about $91,000)** to link South Afric
 - **Agent tools:** a ladder from a free, ad-supported landing page, to a page linked to WhatsApp, Facebook and the big portals, to the agent's own website, which shows only the agent's own partners, from R0 to R449 a month (Property24's solo-agent entry package is R694 a month). Everyone signs up free, and credits from sponsors and from referring other agents pay for higher tiers.
 - **Home loans:** buyers' finance applications sent straight from the agent's listing to our loan desk.
 - **Advertising and sponsorship:** Google ads on free pages, banners for high-value advertisers such as insurers, banks and home-loan providers, and local sponsors on each agent's page, who earn the agent credits.
-- **Services around the sale:** cell packages and contracts for agents, landing pages for the plumbers, electricians, attorneys and other providers agents work with, and later, client document packs sent to originators.
+- **Services around the sale:** cell packages and contracts for agents, landing pages for the plumbers, electricians, attorneys and other providers agents work with, "buying a home" and "selling a home" checklists that route each ticked service to a partner, insurance advertising, a bank-repossessed and assisted-sale property section, property auction listings, and later, client document packs sent to originators.
 
 **The numbers (estimates).** Revenue of R0.8 million in year 1, R4.7 million in year 2 and R11.5 million in year 3. The business is profitable every month from month 14 and has paid back its losses by month 20. Across a range from 35% to 150% of target volumes, 3-year income runs from R5.9 million to R25.5 million, and the R1.5 million covers the lowest cash point in every case, with hiring held back by the plan's gates when volumes lag.
 
@@ -229,6 +229,38 @@ Once an agent uses our tools every day, we can sell them, and their buyers, the 
 | Advertising (banks, insurers, developers) | All users | Ad space on the portal, group and newsletters |
 
 Every referral is disclosed to the client, and partners are vetted before they are listed.
+
+## Checklists, insurance, bank-repossessed and auction property
+
+Four more income streams sit naturally around every property on the platform. They are **not in the financial projections**: they are upside, added as partners sign up.
+
+**"Buying a home" and "Selling a home" checklists.** Every listing page and agent website carries a simple tick-list. The buyer or seller ticks the services they need, and each tick goes to a vetted partner, with the person's consent.
+
+| Buying a home: tick what you need | Selling a home: tick what you need |
+| --- | --- |
+| Home-loan pre-approval | Free valuation |
+| Bond protection and life cover | Electrical, gas, plumbing and beetle certificates |
+| Homeowner's and household insurance | Photography, video and staging |
+| Transfer and bond attorneys | Repairs, painting and garden clean-up |
+| Moving and storage | Moving and storage |
+| Security, alarm and fibre installation | Bridging finance |
+
+Partners pay a fixed advertising or placement fee, or a flat fee per qualified enquiry, so the checklist also feeds the business circle.
+
+**Insurance advertising.** Insurance is one of the most valuable advertising categories, and every home buyer needs homeowner's, household and bond-protection cover. Insurers and licensed brokers buy placement on the checklists, listing pages, area reports and newsletters. Insurance is set up carefully: in April 2026 the High Court held that a lead-referral arrangement paid by a percentage of premiums was an unlicensed intermediary service under FAIS ([Cliffe Dekker Hofmeyr](https://www.cliffedekkerhofmeyr.com/news/publications/2026/South-Africa/Corporate-Commercial/corporate-commercial-alert-5-august-is-your-lead-generation-model-about-to-become-illegal)). So SA Estate Agents is paid flat advertising and placement fees, never a share of premiums, and every quote and policy is handled by a licensed insurer or broker. If insurance grows large enough, we can apply for our own FSP licence or partner as a licensed representative.
+
+**Bank-repossessed and bank-assisted property.** Banks sell repossessed homes through approved agents and auctioneers; Nedbank, for example, uses only bank-appointed vendors, registered and approved auctioneers and estate agents ([Nedbank](https://personal.nedbank.co.za/terms-and-conditions/repossessed-properties.html)). Bank-assisted sales let owners in arrears sell before repossession, often with help such as settled municipal arrears ([Zawya](https://www.zawya.com/en/economy/africa/south-africa-buying-repossessed-property-in-2026-what-every-savvy-buyer-should-know-aaqk4h7i)), and the banks list this stock on property sites ([Private Property](https://www.privateproperty.co.za/advice/property/articles/bank-repossessions-of-private-properties/9584)). With the founder's banking background, SA Estate Agents can:
+
+- run a "Bank and assisted-sale property" section, with listing packages paid by banks and their panel agents;
+- help independent agents qualify for and join bank panels;
+- route buyers of this stock to the home-loan desk;
+- help owners in arrears onto assisted-sale programmes early, which protects their credit record and fits the plan's consumer-protection aim.
+
+Repossession sales are under public scrutiny, with a court challenge against the major banks heard from February 2026 ([EWN](https://www.ewn.co.za/2026/02/23/major-banks-face-court-challenge-over-repossessed-home-sales)), so this section leads with assisted sales and fair, transparent pricing.
+
+**Property auctions.** Auctions are growing: one auction house recorded R328 million of sales in May 2026, nearly half of the roughly R700 million sold across the auction sector that month, and expects up to 50% growth in 2026/27 ([Everything Property](https://everythingproperty.co.za/?p=30864)). Auction houses can buy listing packages and featured placement for upcoming auctions, agents can bring sellers to auction, and bidders can get finance pre-approval through the loan desk. Online bidding through a partner is a later option.
+
+**Illustrative size by year 3 (not in the projections):** checklist enquiries, about 4,000 a year at R80 each (R320,000); 3 insurance advertisers at R5,000 a month (R180,000); 4 bank or auction partners at R7,500 a month (R360,000). About R860,000 a year in total, to be tested in 2027.
 
 ## Competition
 
@@ -514,3 +546,9 @@ As of 14 Dec 2026. Portal prices are from the founder's December 2026 competitor
 - Competitor prices for RealtyPA and eKhaya Listing: their published price lists, checked by the AI review team on 14 Dec 2026
 - [Consumer Protection Act, section 43: pyramid and related schemes](https://www.acts.co.za/consumer-protection-/43_pyramid_and_related_schemes)
 - [Meta Advertising Standards: unrealistic outcomes and income opportunities](https://transparency.meta.com/de-de/policies/ad-standards/deceptive-content/unrealistic-outcomes)
+- [Cliffe Dekker Hofmeyr: lead-referral fees and FAIS, Aug 2026](https://www.cliffedekkerhofmeyr.com/news/publications/2026/South-Africa/Corporate-Commercial/corporate-commercial-alert-5-august-is-your-lead-generation-model-about-to-become-illegal)
+- [Nedbank: repossessed properties terms](https://personal.nedbank.co.za/terms-and-conditions/repossessed-properties.html)
+- [Zawya: buying repossessed property in 2026](https://www.zawya.com/en/economy/africa/south-africa-buying-repossessed-property-in-2026-what-every-savvy-buyer-should-know-aaqk4h7i)
+- [Private Property: bank repossessions and FNB QuickSell](https://www.privateproperty.co.za/advice/property/articles/bank-repossessions-of-private-properties/9584)
+- [EWN: court challenge over repossessed home sales, Feb 2026](https://www.ewn.co.za/2026/02/23/major-banks-face-court-challenge-over-repossessed-home-sales)
+- [Everything Property: auction market and Galetti May 2026 sales](https://everythingproperty.co.za/?p=30864)
