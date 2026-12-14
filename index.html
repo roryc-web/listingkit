@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ListingKit — free listing pages and ads for SA estate agents</title>
 <meta property="og:title" content="ListingKit — free listing pages and ads for SA estate agents">
-<meta property="og:description" content="One form. Every listing ad. Leads straight to your WhatsApp. Free, no login.">
+<meta property="og:description" content="One form. Every listing ad, photo posts and WhatsApp viewing bookings for SA estate agents. Free, no login. By SA Estate Agents.">
 <meta property="og:url" content="https://listingkit.tech/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#14213d">
@@ -2311,13 +2311,14 @@ var qrcode = function() {
 
 </script>
 <style>
-:root{--ink:#14213d;--muted:#5c677d;--line:#e3e6ec;--bg:#f7f8fa;--card:#fff;--accent:#0f766e;--accent-2:#e6f4f1;--wa:#1fa855}
+:root{--ink:#14213d;--muted:#5c677d;--line:#e3e6ec;--bg:#f7f8fa;--card:#fff;--accent:#0f766e;--accent-2:#e6f4f1;--wa:#1fa855;--brand:#f28c28}
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
 header{background:var(--ink);color:#fff;padding:18px 20px}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .logo{font-weight:800;font-size:20px;letter-spacing:-.3px}
 .logo span{color:#5eead4}
+.logo small{display:block;font-weight:500;font-size:12px;opacity:.75;letter-spacing:0}
 .tag{font-size:13px;opacity:.8}
 .wrap{max-width:880px;margin:0 auto}
 main{padding:20px}
@@ -2327,48 +2328,61 @@ main{padding:20px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
 label{display:block;font-size:13px;font-weight:600;margin-bottom:4px}
 input,select,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:9px;font:inherit;background:#fff;color:var(--ink)}
+input[type=file]{padding:8px;background:var(--bg)}
 textarea{min-height:80px;resize:vertical}
 .full{grid-column:1/-1}
 .hint{font-size:12px;color:var(--muted);margin-top:3px}
-button,.btn{appearance:none;border:0;border-radius:10px;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer;background:var(--accent);color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+button,.btn{appearance:none;border:0;border-radius:10px;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer;background:var(--accent);color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:8px;justify-content:center}
 .btn.secondary{background:var(--accent-2);color:var(--accent)}
 .btn.wa{background:var(--wa)}
+.btn.small{padding:8px 12px;font-size:13px}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 h2{font-size:18px;margin:0 0 12px}
 .out{border:1px solid var(--line);border-radius:10px;margin-bottom:12px;overflow:hidden}
-.out-h{display:flex;justify-content:space-between;align-items:center;background:var(--bg);padding:8px 12px;font-weight:700;font-size:14px}
+.out-h{display:flex;justify-content:space-between;align-items:center;background:var(--bg);padding:8px 12px;font-weight:700;font-size:14px;gap:8px}
 .out-h button{padding:6px 12px;font-size:13px}
 .out pre{margin:0;padding:12px;white-space:pre-wrap;font-family:inherit;font-size:14px}
 .hidden{display:none}
 .share{word-break:break-all;font-size:13px;background:var(--bg);padding:10px;border-radius:8px}
 #qr{background:#fff;padding:10px;display:inline-block;border:1px solid var(--line);border-radius:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.pc{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
+.pc img{display:block;width:100%;height:auto;background:#ddd}
+.pc .row{padding:10px}
 .listing .price{font-size:30px;font-weight:800;margin:4px 0}
 .listing .loc{color:var(--muted)}
 .facts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 .fact{background:var(--accent-2);color:var(--accent);padding:6px 12px;border-radius:999px;font-weight:700;font-size:14px}
 .agent{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.ppra{font-size:12px;color:var(--accent);font-weight:600}
+.book{border-top:1px solid var(--line);margin-top:16px;padding-top:16px}
+.safe{background:var(--accent-2);border-radius:10px;padding:10px 12px;font-size:13px;color:var(--ink);margin-bottom:12px}
 footer{color:var(--muted);font-size:12px;text-align:center;padding:24px 20px 40px}
-.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;font-size:14px;opacity:0;transition:opacity .2s}
+footer a,.credit a{color:var(--accent);font-weight:600}
+.credit{font-size:13px;text-align:center;color:var(--muted);margin:6px 0 0}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
 .toast.show{opacity:1}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:18px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:18px}
 .step{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:14px}
 .step b{display:block;color:var(--accent);font-size:13px}
+.new{background:var(--brand);color:#fff;font-size:11px;font-weight:800;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:middle}
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="logo">Listing<span>Kit</span></div><div class="tag">Free · No login · Made in South Africa</div></div></header>
+<header><div class="wrap"><div class="logo">Listing<span>Kit</span><small>by SA Estate Agents</small></div><div class="tag">Free · No login · Made in South Africa</div></div></header>
 <main><div class="wrap">
 
 <!-- CREATE VIEW -->
 <section id="create">
   <div class="hero">
     <h1>One form. Every listing ad. Leads straight to your WhatsApp.</h1>
-    <p>Fill in the property once. ListingKit writes your portal description, Facebook post, WhatsApp broadcast and show-day message, and gives you a listing page and QR code to share.</p>
+    <p>Fill in the property once. ListingKit writes your portal, Facebook, Marketplace and WhatsApp ads, turns your photos into ready-to-post images, and gives you a listing page where buyers book viewings on WhatsApp.</p>
   </div>
   <div class="steps">
-    <div class="step"><b>1. Fill in</b>Suburb, price, rooms and features.</div>
-    <div class="step"><b>2. Copy</b>Four ready-to-paste ad versions.</div>
-    <div class="step"><b>3. Share</b>Your own listing page and QR code.</div>
+    <div class="step"><b>1. Fill in</b>Suburb, price, rooms, features and photos.</div>
+    <div class="step"><b>2. Post</b>Five ready-to-paste ads and photo cards for Facebook and WhatsApp Status.</div>
+    <div class="step"><b>3. Share</b>Your listing page and show-day QR code.</div>
+    <div class="step"><b>4. Know who's coming</b>Buyers book viewings with their name and number, straight to your WhatsApp.</div>
   </div>
   <form id="f" class="card" autocomplete="on">
     <h2>Property details</h2>
@@ -2390,16 +2404,21 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:24px 20px 40p
         <div class="hint">One feature per line. Three to six works best.</div></div>
       <div><label for="show">Show day (optional)</label><input id="show" placeholder="Sun 20 Dec, 14:00–16:00"></div>
       <div><label for="ref">Listing ref (optional)</label><input id="ref" placeholder="TV-1024"></div>
+      <div class="full"><label for="photos">Photos for your posts (optional) <span class="new">NEW</span></label>
+        <input id="photos" type="file" accept="image/*" multiple>
+        <div class="hint">Pick up to 4. Each becomes a ready-to-post image with the price, details and QR code. Your photos stay on your phone; nothing is uploaded.</div></div>
     </div>
     <h2 style="margin-top:20px">Your details</h2>
     <div class="grid">
       <div><label for="agent">Your name</label><input id="agent" placeholder="Thandi Mokoena" required></div>
       <div><label for="agency">Agency</label><input id="agency" placeholder="Coastal Homes"></div>
       <div><label for="wa">WhatsApp number</label><input id="wa" inputmode="tel" placeholder="082 123 4567" required>
-        <div class="hint">Buyers tap a button to message you here.</div></div>
+        <div class="hint">Buyers message you and book viewings here.</div></div>
+      <div><label for="ppra">PPRA FFC number (optional)</label><input id="ppra" placeholder="2024123456">
+        <div class="hint">Adds "Registered with the PPRA" to your ads and page.</div></div>
     </div>
     <div class="row" style="margin-top:18px"><button type="submit">Create my listing kit</button>
-      <span class="hint">Nothing is stored on our servers — your listing lives in its own link.</span></div>
+      <span class="hint">Nothing is stored on our servers. Your listing lives in its own link, and your details are remembered on this device only.</span></div>
   </form>
 
   <div id="results" class="hidden">
@@ -2407,15 +2426,21 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:24px 20px 40p
       <h2>Your ads</h2>
       <div id="outs"></div>
     </div>
+    <div class="card hidden" id="cardsBox">
+      <h2>Your photo posts</h2>
+      <p class="hint" style="margin-top:-6px">Square images for Facebook, Instagram and Marketplace, plus a tall one for WhatsApp Status. Tap Share on your phone to post straight to WhatsApp or Facebook.</p>
+      <div class="cards" id="cards"></div>
+    </div>
     <div class="card">
       <h2>Your listing page</h2>
-      <p class="hint">Share this link anywhere. Buyers see the listing and can WhatsApp you in one tap.</p>
+      <p class="hint">Share this link anywhere. Buyers see the listing, check the area map, and book a viewing with their name and number, sent to your WhatsApp.</p>
       <div class="share" id="link"></div>
       <div class="row" style="margin-top:10px">
         <button type="button" id="copyLink">Copy link</button>
         <a class="btn secondary" id="openLink" target="_blank" rel="noopener">Open page</a>
         <a class="btn wa" id="shareWa" target="_blank" rel="noopener">Send on WhatsApp</a>
       </div>
+      <div class="safe" style="margin-top:14px"><b>Safer viewings:</b> viewing requests arrive in your WhatsApp with the buyer's name, number, preferred time and how many people are coming. Call back to confirm before you meet, and keep the chat as your record.</div>
       <h2 style="margin-top:20px">Show-day QR code</h2>
       <p class="hint">Print it on your board. It opens your listing page.</p>
       <div id="qr"></div>
@@ -2433,29 +2458,64 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:24px 20px 40p
     <div class="facts" id="vFacts"></div>
     <div id="vDesc"></div>
     <div id="vShow" class="hint"></div>
+    <div class="row" style="margin-top:10px"><a class="btn secondary small" id="vMap" target="_blank" rel="noopener">View area on map</a></div>
     <div class="agent">
-      <div><b id="vAgent"></b><div class="hint" id="vAgency"></div></div>
+      <div><b id="vAgent"></b><div class="hint" id="vAgency"></div><div class="ppra" id="vPpra"></div></div>
       <a class="btn wa" id="vWa" target="_blank" rel="noopener">WhatsApp the agent</a>
     </div>
+    <div class="book">
+      <h2>Book a viewing</h2>
+      <form id="bk">
+        <div class="grid">
+          <div><label for="bName">Your name</label><input id="bName" autocomplete="name" required></div>
+          <div><label for="bPhone">Your phone number</label><input id="bPhone" inputmode="tel" autocomplete="tel" required></div>
+          <div><label for="bWhen">Preferred day and time</label><input id="bWhen" placeholder="Sat morning, or Sun 14:00"></div>
+          <div><label for="bPeople">People attending</label><select id="bPeople"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
+          <div class="full"><label for="bNote">Anything else? (optional)</label><input id="bNote" placeholder="e.g. pre-approved for a bond, need a pet-friendly home"></div>
+        </div>
+        <div class="row" style="margin-top:12px"><button type="submit" class="btn wa">Send viewing request on WhatsApp</button></div>
+        <p class="hint">Your details go straight to the agent on WhatsApp. ListingKit doesn't store them. The agent will confirm the time with you, and may ask to see ID at the viewing.</p>
+      </form>
+    </div>
   </div>
-  <p class="hint" style="text-align:center">Listing page made with <a href="./">ListingKit</a> — free for estate agents.</p>
+  <p class="credit">Listing page made with <a href="./">ListingKit</a>, free for estate agents · by <a href="https://www.facebook.com/saestateagent" target="_blank" rel="noopener">SA Estate Agents</a></p>
 </section>
 
 </div></main>
-<footer>ListingKit · Free listing tools for South African estate agents · Listings are created by the agent; ListingKit does not verify property details.</footer>
+<footer>ListingKit by <a href="https://www.facebook.com/saestateagent" target="_blank" rel="noopener">SA Estate Agents</a> · Free listing tools for South African estate agents · Listings are created by the agent; ListingKit does not verify property details.</footer>
 <div class="toast" id="toast">Copied</div>
 
 <script>
 const $ = id => document.getElementById(id);
-const fields = ["type","deal","price","suburb","city","beds","baths","park","size","erf","feat","show","ref","agent","agency","wa"];
+const fields = ["type","deal","price","suburb","city","beds","baths","park","size","erf","feat","show","ref","agent","agency","wa","ppra"];
+const remember = ["agent","agency","wa","ppra"];
 
-function rand(n){ return n.replace(/[^\d]/g,"").replace(/\B(?=(\d{3})+(?!\d))/g," "); }
+function rand(n){ return String(n||"").replace(/[^\d]/g,"").replace(/\B(?=(\d{3})+(?!\d))/g," "); }
 function waNum(n){ let d=(n||"").replace(/[^\d]/g,""); if(d.startsWith("0")) d="27"+d.slice(1); return d; }
-function enc(o){ return btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,""); }
-function dec(s){ s=s.replace(/-/g,"+").replace(/_/g,"/"); return JSON.parse(decodeURIComponent(escape(atob(s)))); }
-function toast(t){ const el=$("toast"); el.textContent=t||"Copied"; el.classList.add("show"); setTimeout(()=>el.classList.remove("show"),1400); }
-function copy(t,msg){ navigator.clipboard.writeText(t).then(()=>toast(msg)).catch(()=>{ const a=document.createElement("textarea"); a.value=t; document.body.appendChild(a); a.select(); document.execCommand("copy"); a.remove(); toast(msg); }); }
+function enc(o){ const c={}; Object.keys(o).forEach(k=>{ if(o[k]!=="" && o[k]!=null) c[k]=o[k]; }); return btoa(unescape(encodeURIComponent(JSON.stringify(c)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,""); }
+function b64u(bytes){ let s=""; bytes.forEach(b=>s+=String.fromCharCode(b)); return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,""); }
+function unb64u(t){ t=t.replace(/-/g,"+").replace(/_/g,"/"); const s=atob(t), a=new Uint8Array(s.length); for(let i=0;i<s.length;i++) a[i]=s.charCodeAt(i); return a; }
+function clean(o){ const c={}; Object.keys(o).forEach(k=>{ if(o[k]!=="" && o[k]!=null) c[k]=o[k]; }); if(c.type==="House") delete c.type; if(c.deal==="sale") delete c.deal; return c; }
+async function packLink(o){
+  if(window.CompressionStream){ try{
+    const data=new TextEncoder().encode(JSON.stringify(clean(o)));
+    const cs=new Blob([data]).stream().pipeThrough(new CompressionStream("deflate-raw"));
+    const buf=new Uint8Array(await new Response(cs).arrayBuffer());
+    return "#z="+b64u(buf);
+  }catch(e){} }
+  return "#l="+enc(o);
+}
+async function unpackZ(t){
+  const ds=new Blob([unb64u(t)]).stream().pipeThrough(new DecompressionStream("deflate-raw"));
+  const o=JSON.parse(await new Response(ds).text()); return norm(o);
+}
+function norm(o){ fields.forEach(k=>{ if(o[k]==null) o[k]=""; }); if(!o.type) o.type="House"; if(!o.deal) o.deal="sale"; return o; }
+function dec(s){ s=s.replace(/-/g,"+").replace(/_/g,"/"); const o=JSON.parse(decodeURIComponent(escape(atob(s)))); fields.forEach(k=>{ if(o[k]==null) o[k]=""; }); if(!o.type) o.type="House"; if(!o.deal) o.deal="sale"; return o; }
+function toast(t){ const el=$("toast"); el.textContent=t||"Copied"; el.classList.add("show"); setTimeout(()=>el.classList.remove("show"),1600); }
+function copy(t,msg){ const fb=()=>{ const a=document.createElement("textarea"); a.value=t; document.body.appendChild(a); a.select(); try{document.execCommand("copy");}catch(e){} a.remove(); toast(msg); }; if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(t).then(()=>toast(msg)).catch(fb); } else fb(); }
 function esc(s){ return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function store(k,v){ try{ localStorage.setItem("lk_"+k,v); }catch(e){} }
+function load(k){ try{ return localStorage.getItem("lk_"+k)||""; }catch(e){ return ""; } }
 
 function facts(d){
   const f=[];
@@ -2469,49 +2529,160 @@ function facts(d){
 function priceStr(d){ const p="R "+rand(d.price); return d.deal==="rent" ? p+" per month" : p; }
 function featList(d){ return (d.feat||"").split("\n").map(s=>s.trim()).filter(Boolean); }
 function where(d){ return [d.suburb,d.city].filter(Boolean).join(", "); }
+function dealWord(d){ return d.deal==="rent"?"to rent":"for sale"; }
+function ppraLine(d){ return d.ppra ? "Registered with the PPRA (FFC "+d.ppra+")" : ""; }
+function mapUrl(d){ return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent([d.suburb,d.city,"South Africa"].filter(Boolean).join(", ")); }
 
 function copyFor(d, url){
-  const F=featList(d), fx=facts(d), loc=where(d), price=priceStr(d), dealWord=d.deal==="rent"?"to rent":"for sale";
-  const typeL=d.type.toLowerCase();
+  const F=featList(d), fx=facts(d), price=priceStr(d), dw=dealWord(d);
+  const typeL=d.type.toLowerCase(), pp=ppraLine(d);
   const roomLine = [d.beds?`${d.beds} bedroom${d.beds=="1"?"":"s"}`:"", d.baths?`${d.baths} bathroom${d.baths=="1"?"":"s"}`:""].filter(Boolean).join(" and ");
   const portal =
-`${d.beds?d.beds+"-bedroom ":""}${typeL} ${dealWord} in ${d.suburb}
+`${d.beds?d.beds+"-bedroom ":""}${typeL} ${dw} in ${d.suburb}
 
 ${roomLine ? `This ${typeL} offers ${roomLine}` : `This ${typeL}`}${d.size?`, with ${d.size} m² of living space`:""}${d.erf?` on a ${d.erf} m² erf`:""}${d.park?` and parking for ${d.park}`:""}.
 ${F.length?"\nHighlights:\n"+F.map(x=>"• "+x).join("\n")+"\n":""}
 Asking ${price}.${d.ref?" Ref: "+d.ref+".":""}
-Contact ${d.agent}${d.agency?" of "+d.agency:""} to arrange a viewing.`;
+Contact ${d.agent}${d.agency?" of "+d.agency:""} to arrange a viewing.${pp?"\n"+pp+".":""}`;
 
   const fb =
-`🏡 ${d.type.toUpperCase()} ${dealWord.toUpperCase()} – ${d.suburb.toUpperCase()}
+`🏡 ${d.type.toUpperCase()} ${dw.toUpperCase()} – ${d.suburb.toUpperCase()}
 💰 ${price}
 ${fx.length?"📐 "+fx.join(" · ")+"\n":""}${F.length?"\n"+F.map(x=>"✅ "+x).join("\n")+"\n":""}${d.show?"\n📅 Show day: "+d.show+"\n":""}
-👉 Full details: ${url}
-📲 WhatsApp ${d.agent}: wa.me/${waNum(d.wa)}`;
+👉 Details and viewing bookings: ${url}
+📲 WhatsApp ${d.agent}: wa.me/${waNum(d.wa)}${pp?"\n"+pp:""}`;
+
+  const mpTitle = `${d.beds?d.beds+" Bed ":""}${d.type} ${d.deal==="rent"?"to Rent":"for Sale"} in ${d.suburb} – ${price}`;
+  const mp =
+`TITLE:
+${mpTitle}
+
+DESCRIPTION:
+${d.beds?d.beds+"-bedroom ":""}${typeL} ${dw} in ${where(d)}.
+${fx.length?fx.join(", ")+".\n":""}${F.length?"\n"+F.map(x=>"- "+x).join("\n")+"\n":""}${d.show?"\nShow day: "+d.show+"\n":""}
+Book a viewing or see full details: ${url}
+Listed by ${d.agent}${d.agency?", "+d.agency:""}.${pp?" "+pp+".":""}`;
 
   const wa =
 `*New listing: ${d.suburb}*
-${d.beds?d.beds+"-bed ":""}${typeL} ${dealWord} – *${price}*
+${d.beds?d.beds+"-bed ":""}${typeL} ${dw} – *${price}*
 ${fx.length?fx.join(" | ")+"\n":""}${F.slice(0,3).map(x=>"- "+x).join("\n")}
-Details: ${url}
+Details and viewing bookings: ${url}
 Reply here to book a viewing. – ${d.agent}`;
 
   const show =
-`SHOW DAY ${d.show?"– "+d.show:""}
-${d.suburb}${d.city?", "+d.city:""} · ${price}
+`SHOW DAY${d.show?" – "+d.show:""}
+${where(d)} · ${price}
 ${fx.join(" · ")}
-Scan the QR code or WhatsApp ${d.agent} on ${d.wa} for details.`;
+Scan the QR code to see the details and book your viewing, or WhatsApp ${d.agent} on ${d.wa}.${pp?"\n"+pp:""}`;
 
-  return [["Portal description (Property24 / Private Property)",portal],["Facebook post",fb],["WhatsApp broadcast",wa],["Show-day message",show]];
+  return [["Portal description (Property24 / Private Property)",portal],["Facebook post (page or group)",fb],["Facebook Marketplace (title + description)",mp],["WhatsApp broadcast",wa],["Show-day message",show]];
 }
 
 function read(){ const o={}; fields.forEach(k=>o[k]=$(k).value.trim()); return o; }
 
-$("f").addEventListener("submit", e=>{
+/* ---------- QR helpers ---------- */
+function makeQr(url){ const q=qrcode(0,"L"); q.addData(url); q.make(); return q; }
+function drawQr(ctx,q,x,y,size,pad){
+  const n=q.getModuleCount(); pad=pad||0;
+  ctx.fillStyle="#fff"; ctx.fillRect(x,y,size,size);
+  const inner=size-pad*2, cell=inner/n;
+  ctx.fillStyle="#000";
+  for(let r=0;r<n;r++) for(let c=0;c<n;c++) if(q.isDark(r,c)) ctx.fillRect(Math.floor(x+pad+c*cell),Math.floor(y+pad+r*cell),Math.ceil(cell),Math.ceil(cell));
+}
+
+/* ---------- Photo cards ---------- */
+let photoFiles=[];
+$("photos").addEventListener("change",e=>{
+  photoFiles=Array.from(e.target.files||[]).filter(f=>/^image\//.test(f.type)).slice(0,4);
+  if((e.target.files||[]).length>4) toast("Using your first 4 photos");
+  if(!$("results").classList.contains("hidden")&&window._lk) renderCards(window._lk.d,window._lk.url);
+});
+function loadImg(file){ return new Promise((res,rej)=>{ const u=URL.createObjectURL(file); const i=new Image(); i.onload=()=>res(i); i.onerror=rej; i.src=u; }); }
+function cover(ctx,img,x,y,w,h){
+  const r=Math.max(w/img.width,h/img.height), sw=w/r, sh=h/r;
+  ctx.drawImage(img,(img.width-sw)/2,(img.height-sh)/2,sw,sh,x,y,w,h);
+}
+function fitText(ctx,text,maxW,size,weight){
+  let s=size; ctx.font=`${weight||700} ${s}px system-ui,-apple-system,Segoe UI,Roboto,sans-serif`;
+  while(ctx.measureText(text).width>maxW && s>18){ s-=2; ctx.font=`${weight||700} ${s}px system-ui,-apple-system,Segoe UI,Roboto,sans-serif`; }
+  return s;
+}
+function pill(ctx,text,x,y,bg,fg,size){
+  ctx.font=`800 ${size}px system-ui,-apple-system,Segoe UI,Roboto,sans-serif`;
+  const w=ctx.measureText(text).width+size*1.4, h=size*1.9;
+  ctx.fillStyle=bg; roundRect(ctx,x,y,w,h,h/2); ctx.fill();
+  ctx.fillStyle=fg; ctx.textBaseline="middle"; ctx.fillText(text,x+size*0.7,y+h/2); ctx.textBaseline="alphabetic";
+  return w;
+}
+function roundRect(ctx,x,y,w,h,r){ ctx.beginPath(); ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r); ctx.arcTo(x+w,y+h,x,y+h,r); ctx.arcTo(x,y+h,x,y,r); ctx.arcTo(x,y,x+w,y,r); ctx.closePath(); }
+
+function drawCard(img,d,q,story){
+  const W=1080, H=story?1920:1080, c=document.createElement("canvas"); c.width=W; c.height=H;
+  const x=c.getContext("2d");
+  const panelH=story?920:400, photoH=story?H-panelH:H;
+  x.fillStyle="#14213d"; x.fillRect(0,0,W,H);
+  cover(x,img,0,0,W,photoH);
+  if(!story){ const g=x.createLinearGradient(0,H-panelH-160,0,H); g.addColorStop(0,"rgba(20,33,61,0)"); g.addColorStop(0.35,"rgba(20,33,61,.88)"); g.addColorStop(1,"rgba(20,33,61,.97)"); x.fillStyle=g; x.fillRect(0,H-panelH-160,W,panelH+160); }
+  // top pills
+  let px=40; const top=40;
+  px+=pill(x,(d.deal==="rent"?"TO RENT":"FOR SALE"),px,top,"#0f766e","#fff",30)+14;
+  if(d.show) pill(x,"SHOW DAY · "+d.show,px,top,"#f28c28","#fff",26);
+  // text panel
+  const pad=56, qrSize=story?260:230, textW=W-pad*2-(story?0:qrSize+30);
+  let y=H-panelH+(story?90:70);
+  x.fillStyle="#5eead4"; fitText(x,(d.type+" · "+where(d)).toUpperCase(),textW,34,800); x.fillText((d.type+" · "+where(d)).toUpperCase(),pad,y);
+  y+=story?110:92;
+  x.fillStyle="#fff"; fitText(x,priceStr(d),textW,story?100:84,800); x.fillText(priceStr(d),pad,y);
+  const fx=facts(d).slice(0,4).join("  ·  ");
+  if(fx){ y+=story?80:66; x.fillStyle="#e5e7eb"; fitText(x,fx,textW,story?40:34,600); x.fillText(fx,pad,y); }
+  y+=story?90:70;
+  const who=d.agent+(d.agency?" · "+d.agency:"")+"  ·  "+d.wa;
+  x.fillStyle="#fff"; fitText(x,who,textW,story?36:30,600); x.fillText(who,pad,y);
+  if(d.ppra){ y+=story?52:42; x.fillStyle="#a7f3d0"; fitText(x,ppraLine(d),textW,story?28:24,600); x.fillText(ppraLine(d),pad,y); }
+  // QR
+  const qx=story?(W-qrSize)/2:W-pad-qrSize, qy=story?H-qrSize-110:H-qrSize-56;
+  if(story){ x.fillStyle="#fff"; x.font="700 30px system-ui,-apple-system,Segoe UI,Roboto,sans-serif"; x.textAlign="center"; x.fillText("Scan to see details and book a viewing",W/2,qy-28); x.textAlign="left"; }
+  drawQr(x,q,qx,qy,qrSize,16);
+  // credit
+  x.fillStyle="rgba(255,255,255,.55)"; x.font="600 22px system-ui,-apple-system,Segoe UI,Roboto,sans-serif";
+  x.textAlign="right"; x.fillText("listingkit.tech",W-pad,story?H-60:H-18); x.textAlign="left";
+  return c;
+}
+function fileName(d,i,story){ return ("listingkit-"+(d.suburb||"listing")+"-"+(story?"status":"post-"+(i+1))).toLowerCase().replace(/[^a-z0-9-]+/g,"-")+".jpg"; }
+async function renderCards(d,url){
+  const box=$("cardsBox"), wrap=$("cards"); wrap.innerHTML="";
+  if(!photoFiles.length){ box.classList.add("hidden"); return; }
+  box.classList.remove("hidden");
+  const q=makeQr(url), caption=copyFor(d,url)[1][1];
+  const jobs=[]; photoFiles.forEach((f,i)=>jobs.push({f,i,story:false})); jobs.push({f:photoFiles[0],i:0,story:true});
+  for(const j of jobs){
+    let img; try{ img=await loadImg(j.f); }catch(e){ toast("One photo couldn't be read"); continue; }
+    const canvas=drawCard(img,d,q,j.story);
+    const blob=await new Promise(r=>canvas.toBlob(r,"image/jpeg",0.88));
+    const name=fileName(d,j.i,j.story), u=URL.createObjectURL(blob);
+    const el=document.createElement("div"); el.className="pc";
+    el.innerHTML=`<img alt="${j.story?"WhatsApp Status image":"Post image "+(j.i+1)}" src="${u}"><div class="row"><button type="button" class="btn small">Share</button><a class="btn secondary small" download="${name}" href="${u}">Download</a><span class="hint">${j.story?"Status (tall)":"Post (square)"}</span></div>`;
+    const file=new File([blob],name,{type:"image/jpeg"});
+    el.querySelector("button").onclick=async()=>{
+      if(navigator.canShare&&navigator.canShare({files:[file]})){
+        try{ await navigator.share({files:[file],text:caption}); }catch(e){}
+      } else { const a=el.querySelector("a"); a.click(); copy(caption,"Image downloaded, caption copied"); }
+    };
+    wrap.appendChild(el);
+  }
+}
+
+/* ---------- Create ---------- */
+remember.forEach(k=>{ const v=load(k); if(v&&!$(k).value) $(k).value=v; });
+
+$("f").addEventListener("submit", async e=>{
   e.preventDefault();
   const d=read();
   if(!d.price||!d.suburb||!d.agent||!d.wa){ toast("Fill in price, suburb, your name and WhatsApp"); return; }
-  const url=location.origin+location.pathname+"#l="+enc(d);
+  remember.forEach(k=>store(k,d[k]));
+  const url=location.origin+location.pathname+(await packLink(d));
+  window._lk={d,url};
   const outs=$("outs"); outs.innerHTML="";
   copyFor(d,url).forEach(([title,text])=>{
     const box=document.createElement("div"); box.className="out";
@@ -2522,35 +2693,54 @@ $("f").addEventListener("submit", e=>{
   $("link").textContent=url;
   $("copyLink").onclick=()=>copy(url,"Link copied");
   $("openLink").href=url;
-  $("shareWa").href="https://wa.me/?text="+encodeURIComponent(copyFor(d,url)[2][1]);
-  const q=qrcode(0,"M"); q.addData(url); q.make();
-  const n=q.getModuleCount(), cell=Math.max(2,Math.floor(240/(n+8))), size=(n+8)*cell;
-  const c=document.createElement("canvas"); c.width=c.height=size; const x=c.getContext("2d");
-  x.fillStyle="#fff"; x.fillRect(0,0,size,size); x.fillStyle="#000";
-  for(let r=0;r<n;r++) for(let k=0;k<n;k++) if(q.isDark(r,k)) x.fillRect((k+4)*cell,(r+4)*cell,cell,cell);
+  $("shareWa").href="https://wa.me/?text="+encodeURIComponent(copyFor(d,url)[3][1]);
+  const q=makeQr(url), n=q.getModuleCount(), cell=Math.max(2,Math.floor(240/(n+8))), size=(n+8)*cell;
+  const c=document.createElement("canvas"); c.width=c.height=size; drawQr(c.getContext("2d"),q,0,0,size,4*cell);
   $("qr").innerHTML=""; $("qr").appendChild(c);
   $("dlQr").onclick=()=>{ const a=document.createElement("a"); a.download="listingkit-qr-"+(d.suburb||"listing").replace(/\s+/g,"-").toLowerCase()+".png"; a.href=c.toDataURL("image/png"); a.click(); };
   $("results").classList.remove("hidden");
+  renderCards(d,url);
   $("results").scrollIntoView({behavior:"smooth"});
 });
 
+/* ---------- Listing view ---------- */
 function showListing(d){
   $("create").classList.add("hidden"); $("view").classList.remove("hidden");
-  document.title=`${d.type} ${d.deal==="rent"?"to rent":"for sale"} in ${d.suburb} – ${priceStr(d)}`;
-  $("vType").textContent=`${d.type} ${d.deal==="rent"?"to rent":"for sale"}${d.ref?" · Ref "+d.ref:""}`;
+  document.title=`${d.type} ${dealWord(d)} in ${d.suburb} – ${priceStr(d)}`;
+  $("vType").textContent=`${d.type} ${dealWord(d)}${d.ref?" · Ref "+d.ref:""}`;
   $("vPrice").textContent=priceStr(d);
   $("vLoc").textContent=where(d);
   $("vFacts").innerHTML=facts(d).map(x=>`<span class="fact">${esc(x)}</span>`).join("");
   const F=featList(d);
   $("vDesc").innerHTML=F.length?"<ul>"+F.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>":"";
   $("vShow").textContent=d.show?"Show day: "+d.show:"";
+  $("vMap").href=mapUrl(d);
   $("vAgent").textContent=d.agent;
   $("vAgency").textContent=d.agency||"";
-  $("vWa").href="https://wa.me/"+waNum(d.wa)+"?text="+encodeURIComponent(`Hi ${d.agent}, I'm interested in the ${d.type.toLowerCase()} in ${d.suburb} (${priceStr(d)}). Is it still available?`);
+  $("vPpra").textContent=ppraLine(d);
+  const label=`the ${d.type.toLowerCase()} in ${d.suburb} (${priceStr(d)})${d.ref?", ref "+d.ref:""}`;
+  $("vWa").href="https://wa.me/"+waNum(d.wa)+"?text="+encodeURIComponent(`Hi ${d.agent}, I'm interested in ${label}. Is it still available?`);
+  $("bk").addEventListener("submit",ev=>{
+    ev.preventDefault();
+    const n=$("bName").value.trim(), p=$("bPhone").value.trim();
+    if(!n||!p){ toast("Please add your name and phone number"); return; }
+    const msg=`*Viewing request*
+${d.type} ${dealWord(d)} in ${where(d)} – ${priceStr(d)}${d.ref?" (Ref "+d.ref+")":""}
+
+Name: ${n}
+Phone: ${p}
+Preferred time: ${$("bWhen").value.trim()||"Flexible"}
+People attending: ${$("bPeople").value}${$("bNote").value.trim()?"\nNote: "+$("bNote").value.trim():""}
+
+Sent from the ListingKit listing page.`;
+    window.open("https://wa.me/"+waNum(d.wa)+"?text="+encodeURIComponent(msg),"_blank","noopener");
+  });
 }
 
-const m=location.hash.match(/#l=([\w-]+)/);
-if(m){ try{ showListing(dec(m[1])); }catch(e){ console.log("Bad listing link"); } }
+(async()=>{
+  const z=location.hash.match(/#z=([\w-]+)/), m=location.hash.match(/#l=([\w-]+)/);
+  try{ if(z) showListing(await unpackZ(z[1])); else if(m) showListing(dec(m[1])); }catch(e){ console.log("Bad listing link"); }
+})();
 </script>
 </body>
 </html>
