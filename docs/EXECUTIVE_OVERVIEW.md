@@ -1,7 +1,7 @@
 # SA Estate Agents: executive overview
 
 **ListingKit by SA Estate Agents. List once. Share everywhere.**
-Rory Conacher, founder · 14 December 2026 · [Detailed business plan](BUSINESS_PLAN.md) · Live product: [listingkit.tech](https://listingkit.tech)
+Rory Conacher, founder · 14 December 2026 · [Detailed business plan](BUSINESS_PLAN.md) · [3-year budget](BUDGET.md) · Live product: [listingkit.tech](https://listingkit.tech)
 
 All financial figures are planning estimates in South African rand (ZAR), excluding VAT.
 
@@ -55,7 +55,7 @@ Rory Conacher headed marketing, sales support and home loans at NBS Bank and wor
 | Paying agent accounts, year end | 165 | 655 | 1,510 |
 | Registered home loans in the year | 29 | 150 | 326 |
 
-The business is profitable every month from month 14 and pays back its losses by month 20. With every volume halved, the cash low is R1.31 million in month 26, which the R1.5 million covers.
+Line-by-line income, expenses and sign-ups are in the [3-year budget](BUDGET.md). The business is profitable every month from month 14 and pays back its losses by month 20. With every volume halved, the cash low is R1.31 million in month 26, which the R1.5 million covers.
 
 ## The ask and the roadmap
 

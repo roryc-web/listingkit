@@ -377,6 +377,8 @@ In the base case the business is profitable every month from month 14 and has pa
 
 The downside case halves every volume (agents, loans, sponsors, provider pages, SIM cards, advertising) and keeps the costs. Its cash low is R1.31 million in month 26, and it is profitable every month from month 27.
 
+The full line-by-line budget (agent sign-ups, every income and expense line, cash after funding) is in the [3-year budget](BUDGET.md).
+
 **Key assumptions.** Average loan R1.4 million at 0.5% net to us. Google ads earn about R16 a month per free agent (about 400 page views at R40 per 1,000). Business circle slots average R300 a month across packages, half kept and half credited to the agent; provider pages R149 a month. AI and hosting cost R12 per agent a month plus R2,500 fixed. Card and debit-order fees 3.5%. Founder salary R30,000 a month in year 1, R45,000 after. Loan consultants R22,000 a month each plus 15% of loan revenue. Ad and sponsorship sales from month 13, AI calling from month 6, branded sites from month 13. The full model is available on request.
 
 ## Use of funds and milestones

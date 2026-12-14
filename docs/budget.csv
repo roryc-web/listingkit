@@ -1,0 +1,40 @@
+Line,Year 1,Year 2,Year 3,3-year total
+Agent sign-ups,,,,
+"Free agents, year end",1500,4000,7000,
+"Starter plan (R199), year end",120,450,1000,
+"Pro plan (R449), year end",40,180,450,
+"Agency plan (R1,499), year end",5,25,60,
+"Paying accounts, year end",165,655,1510,
+Home loans registered in the year,29,150,326,505
+"SIM cards, year end",0,400,1500,
+Projected income,,,,
+Agent plans,242336,1622335,4334582,6199253
+Website set-up fees,60000,210000,405000,675000
+AI credits,73980,343300,787500,1204780
+Home loans (0.5% net per loan),203000,1050000,2285500,3538500
+Business circle and provider pages,64708,519730,1439400,2023838
+Google ads on free pages,145091,548000,1080000,1773091
+Banner advertising,39000,206500,462500,708000
+Cell packages,0,151200,717000,868200
+Total income,828115,4651065,11511482,16990662
+Expenses,,,,
+Founder salary,360000,540000,540000,1440000
+Operations and compliance admin,150000,180000,180000,510000
+Home-loan consultants,88000,418000,792000,1298000
+Consultant commission (15% of loan income),30450,157500,342825,530775
+Customer support,0,108000,480000,588000
+Advertising and sponsorship sales,0,240000,420000,660000
+"Development (contracted, AI-assisted)",222000,300000,540000,1062000
+AI tools and hosting,152592,509820,1020000,1682412
+Payment fees (3.5%),13171,76147,193448,282766
+Marketing and agent onboarding,144000,240000,360000,744000
+AI outbound calling,28000,96000,180000,304000
+Branded property sites,0,72000,72000,144000
+Cell package set-up,0,60000,0,60000
+"Compliance, legal and insurance",58000,58000,58000,174000
+Office and admin,36000,96000,96000,228000
+Total expenses,1282213,3151467,5274273,9707953
+Net profit (loss),-454098,1499598,6237209,7282709
+Cumulative profit (loss),-454098,1045500,7282709,
+Funding raised,1500000,0,0,1500000
+Cash at year end (funding plus cumulative result),1045902,2545500,8782709,
